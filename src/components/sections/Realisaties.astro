@@ -7,6 +7,7 @@ import Container from '../Container.astro';
 import SectionHeading from '../SectionHeading.astro';
 import Icon from '../Icon.astro';
 import ImagePlaceholder from '../ImagePlaceholder.astro';
+import ResponsiveImg from '../ResponsiveImg.astro';
 import ShineSweep from '../ShineSweep.astro';
 import { galleryFilters, galleryItems, beforeAfter } from '../../data/gallery';
 
@@ -85,14 +86,14 @@ function categoryLabel(value: string) {
         data-ba
         class="relative mt-6 aspect-video touch-none select-none overflow-hidden rounded-card cursor-ew-resize"
       >
-        <img
+        <ResponsiveImg
           src={beforeAfter.after.src}
           alt="Na — nieuwe dakbedekking"
-          loading="lazy"
+          sizes="(min-width: 1180px) 1100px, 100vw"
           class="absolute inset-0 h-full w-full object-cover"
         />
         <div data-ba-before style="clip-path: inset(0 50% 0 0)" class="absolute inset-0">
-          <img src={beforeAfter.before.src} alt="Voor — oude dakbedekking" loading="lazy" class="h-full w-full object-cover" />
+          <ResponsiveImg src={beforeAfter.before.src} alt="Voor — oude dakbedekking" sizes="(min-width: 1180px) 1100px, 100vw" class="h-full w-full object-cover" />
         </div>
         <div
           data-ba-divider

@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "node scripts/fetch-instagram.mjs && astro check && astro build",
+    "build": "node scripts/fetch-instagram.mjs && node scripts/optimize-images.mjs && astro check && astro build",
     "instagram": "node scripts/fetch-instagram.mjs",
     "preview": "astro preview",
     "check": "astro check",

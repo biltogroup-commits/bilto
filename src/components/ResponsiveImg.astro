@@ -1,0 +1,38 @@
+---
+// Foto uit public/images/ als <picture>: WebP in twee breedtes (gsm 480 px en
+// volle breedte, gemaakt door scripts/optimize-images.mjs) met de .jpg als
+// terugval, plus width/height tegen verspringende lay-out. Andere bronnen
+// (of als de WebP-lijst ontbreekt, bv. zonder build) → gewone <img>.
+interface Props {
+  src: string;
+  alt: string;
+  class?: string;
+  loading?: 'lazy' | 'eager';
+  // Hoe breed de foto op het scherm staat; standaard de kaarten in een raster.
+  sizes?: string;
+}
+
+const {
+  src,
+  alt,
+  class: className,
+  loading = 'lazy',
+  sizes = '(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw',
+} = Astro.props;
+
+const lijst = Object.values(import.meta.glob<{ default: Record<string, { width: number; height: number }> }>('../data/image-sizes.json', { eager: true }))[0]?.default ?? {};
+const maat = lijst[src];
+const base = src.replace(/\.jpe?g$/i, '');
+const srcset = maat ? [maat.width > 480 ? `${base}-480.webp 480w` : '', `${base}.webp ${maat.width}w`].filter(Boolean).join(', ') : '';
+---
+
+{
+  maat ? (
+    <picture class="block">
+      <source type="image/webp" srcset={srcset} sizes={sizes} />
+      <img src={src} alt={alt} width={maat.width} height={maat.height} loading={loading} decoding="async" class={className} />
+    </picture>
+  ) : (
+    <img src={src} alt={alt} loading={loading} decoding="async" class={className} />
+  )
+}

@@ -28,3 +28,7 @@ src/data/instagram.json
 
 # Blender-bron van de Over ons-animatie (groot, enkel lokaal)
 3d/
+
+# Gegenereerd door scripts/optimize-images.mjs bij elke build.
+public/images/**/*.webp
+src/data/image-sizes.json

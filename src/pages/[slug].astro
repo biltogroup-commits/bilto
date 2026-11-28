@@ -11,6 +11,7 @@ import DienstenLinks from '../components/DienstenLinks.astro';
 import { company } from '../data/company';
 import ImagePlaceholder from '../components/ImagePlaceholder.astro';
 import Icon from '../components/Icon.astro';
+import { getArtikels } from '../lib/content';
 
 export async function getStaticPaths() {
   const services = await getCollection('services');
@@ -22,6 +23,9 @@ export async function getStaticPaths() {
 
 const { service } = Astro.props;
 const { Content } = await render(service);
+// Adviesartikels die deze dienst vermelden (frontmatter `diensten`): zo krijgt
+// elke dienstpagina vanzelf links naar de uitleg die erbij hoort.
+const artikels = (await getArtikels()).filter((artikel) => artikel.data.diensten.includes(service.id));
 
 const regio = company.werkgebied;
 const site = Astro.site ?? Astro.url;
@@ -63,8 +67,33 @@ const serviceJsonLd = {
         >
           Gratis offerte
         </a>
+        {
+          artikels.length > 0 && (
+            <div class="mt-10 max-w-lg border-t border-neutral-100 pt-6">
+              <h2 class="text-[13px] font-semibold uppercase tracking-[0.12em] text-neutral-500">Advies bij deze dienst</h2>
+              <ul class="mt-3 grid gap-2">
+                {artikels.map((artikel) => (
+                  <li>
+                    <a
+                      href={`/advies/${artikel.id}`}
+                      class="group inline-flex items-start gap-2 py-1 text-[16px] font-semibold leading-snug text-heading underline decoration-gold/40 underline-offset-4 transition-colors hover:decoration-gold"
+                    >
+                      {artikel.data.title}
+                      <Icon name="arrow-right" class="mt-1 h-4 w-4 shrink-0 transition-transform duration-200 group-hover:translate-x-1" />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )
+        }
       </div>
-      <ImagePlaceholder label={service.data.image.label} ratio={service.data.image.ratio} src={service.data.image.src} />
+      <ImagePlaceholder
+        label={service.data.image.label}
+        ratio={service.data.image.ratio}
+        src={service.data.image.src}
+        sizes="(min-width: 900px) 50vw, 100vw"
+      />
     </Container>
   </section>
   <DienstenLinks eyebrow="Diensten" titel="Andere diensten van Bilto" huidig={service.id} />

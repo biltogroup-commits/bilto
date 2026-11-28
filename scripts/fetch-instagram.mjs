@@ -61,7 +61,7 @@ async function savePoster(url, file) {
   const res = await fetch(url);
   if (!res.ok) throw new Error(`poster ${res.status}`);
   const input = Buffer.from(await res.arrayBuffer());
-  await sharp(input).resize({ width: POSTER_WIDTH, withoutEnlargement: true }).jpeg({ quality: 78, mozjpeg: true }).toFile(file);
+  await sharp(input).resize({ width: POSTER_WIDTH, withoutEnlargement: true }).webp({ quality: 74 }).toFile(file);
 }
 
 // Eerste regel van het onderschrift, zonder hashtags — voor alt-tekst en label.
@@ -105,7 +105,7 @@ async function main() {
 
       try {
         const id = String(item.id).replace(/\D/g, '');
-        await savePoster(posterUrl, path.join(mediaDir, `${id}.jpg`));
+        await savePoster(posterUrl, path.join(mediaDir, `${id}.webp`));
         let video = null;
         if (isVideo && item.media_url && (await download(item.media_url, path.join(mediaDir, `${id}.mp4`)))) {
           video = `/instagram/${id}.mp4`;
@@ -116,7 +116,7 @@ async function main() {
           caption: shortCaption(item.caption),
           permalink: item.permalink,
           timestamp: item.timestamp,
-          poster: `/instagram/${id}.jpg`,
+          poster: `/instagram/${id}.webp`,
           video,
         });
       } catch (err) {
