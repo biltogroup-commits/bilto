@@ -82,6 +82,13 @@
     letter-spacing: -0.01em;
   }
 
+  .prose-bilto h3 {
+    margin-top: 1.75rem;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.35;
+  }
+
   /* Lange URL's (bv. gegevensbeschermingsautoriteit.be) breken op smalle schermen. */
   .prose-bilto a {
     overflow-wrap: anywhere;

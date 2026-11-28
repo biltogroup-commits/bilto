@@ -1,6 +1,6 @@
 ---
 title: "Premie voor dak- en gevelisolatie in 2026: wie krijgt nog iets?"
-description: "Sinds 1 maart 2026 krijgen enkel lagere en middeninkomens nog Mijn VerbouwPremie voor dak- en gevelisolatie. Bedragen, inkomensgrenzen en voorwaarden."
+description: "Sinds 1 maart 2026 krijgen enkel lagere en middeninkomens nog Mijn VerbouwPremie voor dak- en gevelisolatie. Bedragen, inkomensgrenzen en de goedkope Mijn VerbouwLening."
 gepubliceerd: 2026-11-10
 gecontroleerd: 2026-11-10
 diensten: [dakwerken, gevelwerken, asbestverwijdering]
@@ -13,6 +13,14 @@ bronnen:
     url: "https://www.vlaanderen.be/bouwen-wonen-en-energie/bouwen-en-verbouwen/premies-voor-renovatie/mijn-verbouwpremie/mijn-verbouwpremie-voor-dak"
   - titel: "Vlaanderen.be — Mijn VerbouwPremie voor buitenmuur"
     url: "https://www.vlaanderen.be/bouwen-wonen-en-energie/bouwen-en-verbouwen/premies-voor-renovatie/mijn-verbouwpremie/mijn-verbouwpremie-voor-buitenmuur"
+  - titel: "VEKA — Mijn VerbouwLening is nog voordeliger in 2026"
+    url: "https://www.vlaanderen.be/veka/mijn-verbouwlening-is-nog-voordeliger-in-2026"
+  - titel: "Vlaanderen.be — Wie in aanmerking komt voor Mijn VerbouwLening"
+    url: "https://www.vlaanderen.be/bouwen-wonen-en-energie/lenen-voor-een-woning/mijn-verbouwlening/wie-in-aanmerking-komt-voor-mijn-verbouwlening"
+  - titel: "Vlaanderen.be — Werken die in aanmerking komen voor Mijn VerbouwLening"
+    url: "https://www.vlaanderen.be/bouwen-wonen-en-energie/lenen-voor-een-woning/mijn-verbouwlening/werken-die-in-aanmerking-komen-voor-mijn-verbouwlening"
+  - titel: "Vlaanderen.be — Hoe vraag ik Mijn VerbouwLening aan?"
+    url: "https://www.vlaanderen.be/bouwen-wonen-en-energie/lenen-voor-een-woning/mijn-verbouwlening/hoe-vraag-ik-mijn-verbouwlening-aan"
 ---
 
 **Kort antwoord:** sinds 1 maart 2026 krijg je via Mijn VerbouwPremie alleen nog een premie voor dak- of gevelisolatie als je **eigenaar-bewoner bent in inkomenscategorie 3 of 4**, of als je je woning verhuurt via een woonmaatschappij. Hogere inkomens (categorie 1 en 2) en andere verhuurders krijgen voor isolatie geen premie meer. Zij kunnen alleen nog een premie aanvragen voor een warmtepomp of warmtepompboiler, tot en met 31 december 2027.
@@ -71,6 +79,20 @@ Heb je een tweede woning of bouwgrond volledig in volle eigendom, dan kom je aut
 - Bewaar alle documenten, betalingsbewijzen en foto's van voor en na de werken tot 2 jaar na de uitbetaling.
 
 Je vraagt de premie aan via Mijn VerbouwLoket. Op vlaanderen.be staat een simulator waarmee je vooraf je bedrag kan berekenen.
+
+## Lenen voor isolatie: Mijn VerbouwLening
+
+Naast de premie bestaat er een goedkope lening van de Vlaamse overheid. Die loopt niet via een bank maar via het Energiehuis van je gemeente.
+
+- **Voor wie:** eigenaar-bewoners in inkomenscategorie 2, 3 of 4 die geen andere woning of bouwgrond in volle eigendom hebben. Categorie 1 komt niet in aanmerking. Ook verhuurders en verenigingen van mede-eigenaars (VME) kunnen lenen, met eigen voorwaarden.
+- **Rente:** 1,5% in categorie 2, 0,5% in categorie 3 en 0% in categorie 4, voor de hele looptijd.
+- **Bedrag:** tot 60.000 euro inclusief btw, terug te betalen over maximaal 25 jaar.
+- **Categorie 2 in 2026:** een alleenstaande met meer dan 43.240 tot en met 55.020 euro, een koppel of alleenstaande met één persoon ten laste met meer dan 60.520 tot en met 78.610 euro. De grenzen voor categorie 3 en 4 zijn dezelfde als bij de premie hierboven.
+- **Dak:** nieuwe dakisolatie met een Rd-waarde van minstens 4,5 m²K/W. Dakrenovatie telt mee als het dak al voldoende geïsoleerd is of tegelijk geïsoleerd wordt.
+- **Gevel:** spouwmuurisolatie of isolatie aan de binnen- of buitenkant van de buitenmuur. Gevelbekleding en gevelbepleistering tellen alleen mee met voldoende isolatie; gevelreiniging en schilderen niet.
+- De werken gebeuren door een aannemer, en voor dak en gevel geldt dezelfde voorwaarde voor de woning: aangesloten op het elektriciteitsnet of in gebruik vóór 1 januari 2006.
+
+Let op het verschil in timing: de lening vraag je aan **vóór de werken beginnen**, via Mijn VerbouwLoket, met offertes die niet ouder zijn dan 6 maanden. Er mogen dan nog geen facturen zijn. De goedkeuring duurt volgens vlaanderen.be 1 tot 4 maanden. Krijg je achteraf ook Mijn VerbouwPremie, dan gaat die naar een vervroegde terugbetaling van de lening.
 
 ## Dak of gevel laten isoleren
 

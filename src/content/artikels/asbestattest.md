@@ -82,6 +82,32 @@ Ga je renoveren, dan is dat het goede moment om asbest mee te verwijderen. Een s
 - **Mijn VerbouwPremie:** isoleer je tegelijk het dak, dan krijg je 8 euro per m² extra voor de asbestverwijdering door een aannemer. Sinds 1 maart 2026 kan dat alleen nog voor eigenaar-bewoners in inkomenscategorie 3 en 4 en voor verhuurders via een woonmaatschappij. Meer uitleg in [Premie voor dak- en gevelisolatie in 2026](/advies/premie-dak-gevelisolatie).
 - **Premie van Fluvius voor niet-verwarmde gebouwen:** voor een asbestdak op een losstaand, niet-verwarmd gebouw zoals een garage, schuur of stal, als je daarna zonnepanelen legt op minstens 10% van de verwijderde dakoppervlakte. Je kan de premie aanvragen tot 31 december 2029. Volgens OVAM moet een aannemer met een opleidingsattest "eenvoudige handelingen" het asbest verwijderen.
 
+## Kort: veelgestelde vragen
+
+### Is een asbestattest verplicht?
+
+Ja, als je een gebouw van vóór 2001 verkoopt of schenkt. Tegen 2032 moet elke eigenaar van zo'n gebouw er een hebben, ook zonder verkoop.
+
+### Vanaf wanneer is een asbestattest verplicht?
+
+Bij verkoop en schenking sinds 23 november 2022. Voor de gemene delen van een appartementsgebouw vanaf 1 januari 2027. Voor elk gebouw van vóór 2001 tegen 2032.
+
+### Heb ik een asbestattest nodig voor een appartement?
+
+Ja. Verkoop of schenk je een appartement in een gebouw van vóór 2001, dan heb je een attest nodig voor je eigen appartement. Daarnaast moet de vereniging van mede-eigenaars tegen 1 januari 2027 een apart attest hebben voor de gemene delen.
+
+### Heb ik een asbestattest nodig bij een schenking?
+
+Ja, een schenking valt onder dezelfde verplichting als een verkoop. Een erfenis niet.
+
+### Wat als ik ga renoveren?
+
+Het standaard attest onderzoekt alleen wat zichtbaar is. OVAM raadt daarom vóór renovatiewerken een aanvullend onderzoek aan, waarbij de deskundige in de werkzone wanden of vloeren opent. Renoveren is ook het moment om het asbest dat in je attest staat mee te laten verwijderen.
+
+### Moet ik het asbest daarna laten verwijderen?
+
+Voor een woning is dat niet verplicht, voor publieke gebouwen wel. Het attest zegt per materiaal welke actie nodig is.
+
 ## Asbest laten verwijderen
 
 Staat er in je asbestattest "verwijderen", of wil je een asbestcementen dak vervangen? Bilto verwijdert asbest en plaatst daarna een nieuw dak. [Vraag een gratis offerte](/#contact) en stuur je asbestattest mee, dan weten we meteen waar het over gaat.
