@@ -8,6 +8,9 @@ const services = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/services' }),
   schema: z.object({
     title: z.string(),
+    // Optioneel: andere naam enkel voor de <title> van de dienstpagina
+    // (zoekterm), zonder de kaart, het menu of de h1 te wijzigen.
+    seoTitle: z.string().optional(),
     shortDescription: z.string(),
     icon: z.enum([
       'cable',
