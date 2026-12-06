@@ -29,7 +29,7 @@ const artikels = await getArtikels();
                 href={`/advies/${artikel.id}`}
                 class="group flex items-start justify-between gap-6 rounded-card border border-neutral-100 bg-white p-6 transition-all duration-200 hover:-translate-y-1 hover:border-gold hover:shadow-[0_16px_32px_rgba(30,30,30,0.10)]"
               >
-                <span>
+                <span class="min-w-0 hyphens-auto break-words">
                   <span class="block text-[20px] font-bold leading-snug text-heading">{artikel.data.title}</span>
                   <span class="mt-2 block text-[15px] leading-relaxed text-neutral-500">{artikel.data.description}</span>
                 </span>

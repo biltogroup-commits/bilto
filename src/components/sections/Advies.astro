@@ -1,0 +1,53 @@
+---
+// Adviesartikels op de homepage: elke kaart is een gewone link naar het
+// artikel, zodat de homepage (de sterkste pagina) naar elk artikel linkt.
+// Nieuwe artikels verschijnen hier vanzelf (de nieuwste eerst, max. 6).
+import Container from '../Container.astro';
+import SectionHeading from '../SectionHeading.astro';
+import Icon from '../Icon.astro';
+import { getArtikels } from '../../lib/content';
+
+const artikels = (await getArtikels()).slice(0, 6);
+---
+
+{
+  artikels.length > 0 && (
+    <section id="advies" class="scroll-mt-[100px] bg-neutral-50 py-section lg:py-section-lg">
+      <Container>
+        <div class="flex flex-col gap-5 pb-8 lg:flex-row lg:items-end lg:justify-between lg:pb-10" data-reveal>
+          <div>
+            <SectionHeading eyebrow="Advies">
+              Regels en premies, helder uitgelegd
+            </SectionHeading>
+            <p class="mt-4 max-w-xl text-[18px] leading-relaxed text-neutral-700">
+              Asbestattest, 6% btw, premies en renovatieplicht in Vlaanderen — telkens met de officiële bronnen erbij.
+            </p>
+          </div>
+          <a
+            href="/advies"
+            class="group inline-flex items-center gap-2.5 self-start rounded-full border border-neutral-300 bg-white px-5 py-3 text-[15px] font-semibold text-heading transition-all duration-150 hover:-translate-y-0.5 hover:border-gold active:translate-y-0 lg:self-auto"
+          >
+            Alle artikels
+            <Icon name="arrow-right" class="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
+          </a>
+        </div>
+
+        <ul class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3" data-reveal-group>
+          {
+            artikels.map((artikel) => (
+              <li data-reveal>
+                <a
+                  href={`/advies/${artikel.id}`}
+                  class="group flex h-full items-start justify-between gap-4 rounded-card border border-neutral-100 bg-white p-6 transition-all duration-200 hover:-translate-y-1 hover:border-gold hover:shadow-[0_16px_32px_rgba(30,30,30,0.10)]"
+                >
+                  <span class="min-w-0 hyphens-auto break-words text-[18px] font-bold leading-snug text-heading">{artikel.data.title}</span>
+                  <Icon name="arrow-right" class="mt-1 h-5 w-5 shrink-0 text-neutral-500 transition-transform duration-200 group-hover:translate-x-1" />
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </Container>
+    </section>
+  )
+}

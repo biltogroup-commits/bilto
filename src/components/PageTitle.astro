@@ -1,5 +1,7 @@
 ---
-// h1 van de subpagina's (diensten, regio's, juridische pagina's).
+// h1 van de subpagina's (diensten, artikels, juridische pagina's).
+// Lange Nederlandse samenstellingen ("appartementsgebouw") passen op 375px
+// niet op één regel: woordafbreking (lang="nl-BE"), anders breken.
 interface Props {
   class?: string;
 }
@@ -7,6 +9,6 @@ interface Props {
 const { class: className } = Astro.props;
 ---
 
-<h1 class:list={['text-[36px] font-extrabold leading-[1.1] tracking-[-0.02em] text-heading lg:text-[52px]', className]}>
+<h1 class:list={['text-[36px] font-extrabold leading-[1.1] tracking-[-0.02em] text-heading hyphens-auto break-words lg:text-[52px]', className]}>
   <slot />
 </h1>

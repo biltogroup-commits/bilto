@@ -5,6 +5,8 @@ gepubliceerd: 2026-11-06
 gecontroleerd: 2026-11-06
 diensten: [asbestverwijdering, dakwerken, renovatie]
 bronnen:
+  - titel: "OVAM — Het asbestattest voor de gemene delen"
+    url: "https://ovam.vlaanderen.be/gemene-delen"
   - titel: "OVAM — Wanneer heb ik een asbestattest nodig?"
     url: "https://ovam.vlaanderen.be/heb-ik-een-asbestattest-nodig"
   - titel: "OVAM — Veelgestelde vragen over het asbestattest"
@@ -38,7 +40,7 @@ Het **bouwjaar uit het kadaster** telt. Ook een woning van vóór 2001 die na 20
 ## De belangrijke data
 
 - **23 november 2022:** verplicht bij verkoop en schenking.
-- **1 januari 2027:** elke vereniging van mede-eigenaars (VME) moet een apart asbestattest hebben voor de gemene delen van een appartementsgebouw.
+- **31 december 2026:** uiterlijk dan moet elke vereniging van mede-eigenaars (VME) een apart asbestattest hebben voor de gemene delen van een appartementsgebouw. Vanaf 1 januari 2027 krijgt de koper van een appartement beide attesten. Meer in [Asbestattest voor de gemene delen](/advies/asbestattest-gemene-delen).
 - **2030:** verhuurders moeten een asbestattest hebben bij een nieuw huurcontract. OVAM vermeldt dat deze decreetswijziging nog loopt.
 - **2032:** elke eigenaar van een gebouw van vóór 2001 moet een asbestattest hebben.
 - **2034:** de Vlaamse overheid wil dan het meest risicovolle asbest weg hebben, zoals asbestcementen dak- en gevelbekleding. Voor particulieren is dat een streefdoel, geen verplichting.
@@ -90,11 +92,11 @@ Ja, als je een gebouw van vóór 2001 verkoopt of schenkt. Tegen 2032 moet elke 
 
 ### Vanaf wanneer is een asbestattest verplicht?
 
-Bij verkoop en schenking sinds 23 november 2022. Voor de gemene delen van een appartementsgebouw vanaf 1 januari 2027. Voor elk gebouw van vóór 2001 tegen 2032.
+Bij verkoop en schenking sinds 23 november 2022. Voor de gemene delen van een appartementsgebouw uiterlijk op 31 december 2026. Voor elk gebouw van vóór 2001 tegen 2032.
 
 ### Heb ik een asbestattest nodig voor een appartement?
 
-Ja. Verkoop of schenk je een appartement in een gebouw van vóór 2001, dan heb je een attest nodig voor je eigen appartement. Daarnaast moet de vereniging van mede-eigenaars tegen 1 januari 2027 een apart attest hebben voor de gemene delen.
+Ja. Verkoop of schenk je een appartement in een gebouw van vóór 2001, dan heb je een attest nodig voor je eigen appartement. Daarnaast moet de vereniging van mede-eigenaars uiterlijk op 31 december 2026 een apart attest hebben voor de gemene delen, en vanaf 2027 geef je bij de verkoop beide attesten aan de koper. Zie [Asbestattest voor de gemene delen](/advies/asbestattest-gemene-delen).
 
 ### Heb ik een asbestattest nodig bij een schenking?
 
