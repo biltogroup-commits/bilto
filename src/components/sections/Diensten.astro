@@ -35,6 +35,7 @@ const services = await getServices();
                 label={service.data.image.label}
                 ratio={service.data.image.ratio}
                 src={service.data.image.src}
+                sizes="(min-width: 1024px) 33vw, (min-width: 900px) 50vw, calc(100vw - 40px)"
                 class="rounded-none transition-transform duration-500 ease-out group-hover:scale-[1.08]"
               />
               <ShineSweep />
