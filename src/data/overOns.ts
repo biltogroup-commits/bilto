@@ -20,7 +20,7 @@ export const overOns = {
   visual: {
     label: 'Illustratie: een woning krijgt een nieuw dak en een nieuwe gevel',
     video: '/over-ons/renovatie.mp4',
-    posterStart: '/over-ons/renovatie-start.jpg',
-    posterEnd: '/over-ons/renovatie-eind.jpg',
+    posterStart: '/over-ons/renovatie-start.webp',
+    posterEnd: '/over-ons/renovatie-eind.webp',
   },
 };

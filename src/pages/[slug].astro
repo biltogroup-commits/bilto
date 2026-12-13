@@ -88,12 +88,15 @@ const serviceJsonLd = {
           )
         }
       </div>
-      <ImagePlaceholder
-        label={service.data.image.label}
-        ratio={service.data.image.ratio}
-        src={service.data.image.src}
-        sizes="(min-width: 900px) 50vw, 100vw"
-      />
+      <!-- Foto blijft op desktop naast de (langere) tekst staan bij het scrollen. -->
+      <div class="nav:sticky nav:top-28 nav:self-start">
+        <ImagePlaceholder
+          label={service.data.image.label}
+          ratio={service.data.image.ratio}
+          src={service.data.image.src}
+          sizes="(min-width: 900px) 50vw, 100vw"
+        />
+      </div>
     </Container>
   </section>
   <DienstenLinks eyebrow="Diensten" titel="Andere diensten van Bilto" huidig={service.id} />

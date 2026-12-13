@@ -1,5 +1,5 @@
 ---
-title: "Asbestdak: wat mag niet, en wie mag het vervangen?"
+title: "Asbestdak: ontmossen is verboden. Wie mag het vervangen?"
 description: "Een dak of gevel in asbestcement mag je niet ontmossen, coaten of overdekken. Wanneer je het best vervangt, wat je zelf mag en wanneer een aannemer nodig is."
 gepubliceerd: 2026-11-29
 gecontroleerd: 2026-11-29

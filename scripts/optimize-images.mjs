@@ -1,5 +1,6 @@
 // Maakt bij elke build WebP-versies van de foto's in public/images/ (services,
-// realisaties): <naam>.webp op volle breedte en <naam>-480.webp voor gsm's,
+// realisaties): <naam>.webp op volle breedte, <naam>-480.webp en <naam>-720.webp
+// voor gsm's (720 = scherm van 375 px met een pixeldichtheid van 2),
 // plus src/data/image-sizes.json met de echte afmetingen (width/height in de HTML
 // tegen verspringende lay-out). Beide zijn gegenereerd en staan in .gitignore.
 // Een nieuwe foto = enkel de .jpg toevoegen; de rest gebeurt hier.
@@ -9,7 +10,7 @@ import sharp from 'sharp';
 
 const root = process.cwd();
 const dirs = ['public/images/services', 'public/images/realisaties'];
-const SMALL = 480;
+const SMALL = [480, 720];
 const sizes = {};
 
 async function newer(src, out) {
@@ -32,9 +33,11 @@ for (const dir of dirs) {
       await sharp(src).webp({ quality: 74 }).toFile(`${base}.webp`);
       made++;
     }
-    if (width > SMALL && !(await newer(src, `${base}-${SMALL}.webp`))) {
-      await sharp(src).resize({ width: SMALL }).webp({ quality: 72 }).toFile(`${base}-${SMALL}.webp`);
-      made++;
+    for (const w of SMALL) {
+      if (width > w && !(await newer(src, `${base}-${w}.webp`))) {
+        await sharp(src).resize({ width: w }).webp({ quality: 72 }).toFile(`${base}-${w}.webp`);
+        made++;
+      }
     }
   }
 }

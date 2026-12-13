@@ -13,3 +13,8 @@ image:
 Vlakke muren en plafonds zijn de basis van elke afwerking. Bilto pleistert
 binnenwanden en plafonds strak en gelijkmatig, klaar om direct te
 schilderen of te behangen.
+
+## Goed om te weten
+
+- **6% btw.** Pleisterwerk in een woning die minstens tien jaar in gebruik is, valt onder 6% btw als de aannemer het werk en het materiaal rechtstreeks aan jou factureert. Materiaal dat je zelf koopt, kost 21%. Zie [6% btw bij renovatie](/advies/btw-6-procent-renovatie).
+- **Oud pleisterwerk en asbest.** Asbesthoudend pleisterwerk is een risicovolle toepassing: alleen een erkende asbestverwijderaar mag het weghalen. Het standaard asbestattest bekijkt alleen wat zichtbaar is. Daarom raadt OVAM vóór renovatiewerken een aanvullend onderzoek aan, waarbij de deskundige wanden of vloeren opent. Lees [Asbestattest in Vlaanderen](/advies/asbestattest).

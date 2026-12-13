@@ -46,7 +46,7 @@ Het **bouwjaar uit het kadaster** telt. Ook een woning van vóór 2001 die na 20
 - **2034:** de Vlaamse overheid wil dan het meest risicovolle asbest weg hebben, zoals asbestcementen dak- en gevelbekleding. Voor particulieren is dat een streefdoel, geen verplichting.
 - **2040:** Vlaanderen wil volledig asbestveilig zijn.
 
-## Wat kost een asbestattest?
+## Wat kost een asbestattest? Prijs en kosten
 
 OVAM rekent **59 euro** aan voor het afleveren van het attest. De asbestdeskundige rekent die door op zijn factuur. De prijs van het onderzoek zelf bepaalt de deskundige: die hangt af van de grootte en de ouderdom van de gebouwen, de verplaatsing en het aantal stalen dat geanalyseerd moet worden.
 
@@ -93,6 +93,10 @@ Ja, als je een gebouw van vóór 2001 verkoopt of schenkt. Tegen 2032 moet elke 
 ### Vanaf wanneer is een asbestattest verplicht?
 
 Bij verkoop en schenking sinds 23 november 2022. Voor de gemene delen van een appartementsgebouw uiterlijk op 31 december 2026. Voor elk gebouw van vóór 2001 tegen 2032.
+
+### Wat kost een asbestattest?
+
+De asbestdeskundige bepaalt zijn prijs zelf, afhankelijk van de grootte en de ouderdom van de gebouwen, de verplaatsing en het aantal stalen. Daarbovenop rekent OVAM 59 euro voor het afleveren van het attest. Vraag offertes bij meerdere deskundigen en vraag na of de stalen in de prijs zitten.
 
 ### Heb ik een asbestattest nodig voor een appartement?
 

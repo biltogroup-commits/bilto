@@ -11,7 +11,7 @@ export const hero = {
   // verticaal voor mobiel). Posters = eerste frame van elke clip, zodat er
   // geen sprong is wanneer de video start.
   video: {
-    desktop: { src: '/hero.mp4', poster: '/hero-poster.jpg' },
-    mobile: { src: '/hero_mobile.mp4', poster: '/hero-mobile-poster.jpg' },
+    desktop: { src: '/hero.mp4', poster: '/hero-poster.webp' },
+    mobile: { src: '/hero_mobile.mp4', poster: '/hero-mobile-poster.webp' },
   },
 };

@@ -31,7 +31,10 @@ const jsonLd = {
   email: company.email,
   url: Astro.site?.href,
   image: Astro.site ? new URL('/og-image.jpg', Astro.site).href : undefined,
-  sameAs: [instagramProfile.href],
+  // Vierkant logo (180 px): Google vraagt minstens 112×112.
+  logo: Astro.site ? new URL('/apple-touch-icon.png', Astro.site).href : undefined,
+  foundingDate: company.foundingDate,
+  sameAs: [instagramProfile.href, company.facebookHref],
   hasMap: company.mapsHref,
   address: {
     '@type': 'PostalAddress',

@@ -1,6 +1,6 @@
 ---
-// Foto uit public/images/ als <picture>: WebP in twee breedtes (gsm 480 px en
-// volle breedte, gemaakt door scripts/optimize-images.mjs) met de .jpg als
+// Foto uit public/images/ als <picture>: WebP in drie breedtes (480 en 720 px
+// voor gsm's, volle breedte; gemaakt door scripts/optimize-images.mjs) met de .jpg als
 // terugval, plus width/height tegen verspringende lay-out. Andere bronnen
 // (of als de WebP-lijst ontbreekt, bv. zonder build) → gewone <img>.
 interface Props {
@@ -23,7 +23,9 @@ const {
 const lijst = Object.values(import.meta.glob<{ default: Record<string, { width: number; height: number }> }>('../data/image-sizes.json', { eager: true }))[0]?.default ?? {};
 const maat = lijst[src];
 const base = src.replace(/\.jpe?g$/i, '');
-const srcset = maat ? [maat.width > 480 ? `${base}-480.webp 480w` : '', `${base}.webp ${maat.width}w`].filter(Boolean).join(', ') : '';
+const srcset = maat
+  ? [...[480, 720].filter((w) => maat.width > w).map((w) => `${base}-${w}.webp ${w}w`), `${base}.webp ${maat.width}w`].join(', ')
+  : '';
 ---
 
 {

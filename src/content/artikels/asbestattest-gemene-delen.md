@@ -1,6 +1,6 @@
 ---
 title: "Asbestattest gemene delen: wat moet de VME doen vóór 2027?"
-description: "Elke VME van een gebouw van vóór 2001 moet uiterlijk op 31 december 2026 een asbestattest voor de gemene delen hebben. Vanaf 2027 blokkeert het ontbreken ervan de verkoop van een appartement."
+description: "Elke VME van een gebouw van vóór 2001 heeft uiterlijk 31 december 2026 een asbestattest voor de gemene delen nodig. Zonder attest blokkeert vanaf 2027 de verkoop."
 gepubliceerd: 2026-12-06
 gecontroleerd: 2026-12-06
 diensten: [asbestverwijdering, dakwerken, renovatie]

@@ -8,6 +8,7 @@
     "start": "astro dev",
     "build": "node scripts/fetch-instagram.mjs && node scripts/optimize-images.mjs && astro check && astro build",
     "instagram": "node scripts/fetch-instagram.mjs",
+    "indexnow": "node scripts/indexnow.mjs",
     "preview": "astro preview",
     "check": "astro check",
     "astro": "astro"

@@ -47,6 +47,28 @@ Daarvoor bestaat sinds 1 juli 2025 een permanente regeling met een verlaagd tari
 
 Twijfel je over je eigen situatie, dan kan je de FOD Financiën bellen op 02 572 57 57.
 
+## Kort: veelgestelde vragen
+
+### Wanneer geldt 6% btw bij renovatie?
+
+Als de woning minstens tien jaar in gebruik is, je ze na de werken vooral als privéwoning gebruikt en een aannemer de werken rechtstreeks aan jou factureert. Dan geldt 6% op de werken en op het materiaal dat de aannemer levert en plaatst.
+
+### Geldt 6% btw ook voor een verbouwing?
+
+Ja, verbouwen valt eronder: het omvormen, renoveren, verbeteren, herstellen en onderhouden van een woning van minstens tien jaar oud. Wordt het door de omvang eigenlijk nieuwbouw, dan geldt 21%.
+
+### Geldt 6% btw voor materiaal dat ik zelf koop?
+
+Nee. Materiaal dat je zelf koopt, kost altijd 21% btw. Alleen materiaal dat de aannemer levert en plaatst, valt onder 6%.
+
+### Heb ik een attest nodig voor 6% btw?
+
+Nee, sinds 1 juli 2022 niet meer. Op de factuur staat een vermelding over de voorwaarden. Klopt er iets niet, dan meld je dat binnen een maand schriftelijk aan de aannemer.
+
+### Geldt 6% btw bij afbraak en heropbouw?
+
+Daarvoor bestaat sinds 1 juli 2025 een aparte regeling met strengere voorwaarden, onder meer een bewoonbare oppervlakte van ten hoogste 200 m² en je eigen en enige woning. Buiten die regeling blijft afbraak die niet aan een renovatie voorafgaat aan 21%.
+
 ## Renoveren met Bilto
 
 Bilto voert renovaties uit, van dak en gevel tot pleisterwerk, en levert en plaatst het materiaal zelf. [Vraag een gratis offerte](/#contact) en vermeld het bouwjaar van je woning.

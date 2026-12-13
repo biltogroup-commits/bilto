@@ -6,6 +6,10 @@ export const company = {
   name: 'Bilto',
   // Zoals in de KBO (naam BILTO, rechtsvorm BV) — gecontroleerd 2026-10-08.
   legalName: 'BILTO BV',
+  // Oprichting volgens de KBO (10 juli 2024).
+  foundingDate: '2024-07-10',
+  // Facebook-pagina "BILTO Totaalrenovaties" (link van de klant, 2026-12-13).
+  facebookHref: 'https://www.facebook.com/p/BILTO-Totaalrenovaties-61594756230875/',
   slogan: 'Sterke verbindingen, solide constructies',
   city: 'Lokeren',
   region: 'Oost-Vlaanderen',
