@@ -99,6 +99,17 @@
     list-style: disc;
   }
 
+  .prose-bilto ol {
+    padding-left: 1.5rem;
+    list-style: decimal;
+  }
+
+  /* Cijfers zijn tekst: goud haalt het contrast op wit niet. */
+  .prose-bilto ol > li::marker {
+    color: var(--color-heading);
+    font-weight: 600;
+  }
+
   .prose-bilto li + li {
     margin-top: 0.375rem;
   }

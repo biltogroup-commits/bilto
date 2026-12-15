@@ -2,13 +2,15 @@
 title: "Asbestattest in Vlaanderen: wanneer verplicht en wat daarna?"
 description: "Sinds 2022 verplicht bij verkoop, tegen 2032 voor elke eigenaar van een gebouw van vóór 2001. Wat het kost, hoe lang het geldig is en wat je daarna doet."
 gepubliceerd: 2026-11-06
-gecontroleerd: 2026-11-06
+gecontroleerd: 2026-12-15
 diensten: [asbestverwijdering, dakwerken, renovatie]
 bronnen:
   - titel: "OVAM — Het asbestattest voor de gemene delen"
     url: "https://ovam.vlaanderen.be/gemene-delen"
   - titel: "OVAM — Wanneer heb ik een asbestattest nodig?"
     url: "https://ovam.vlaanderen.be/heb-ik-een-asbestattest-nodig"
+  - titel: "OVAM — Zoek een geschikte asbestdeskundige"
+    url: "https://ovam.vlaanderen.be/hoe-kan-ik-een-asbestattest-verkrijgen-"
   - titel: "OVAM — Veelgestelde vragen over het asbestattest"
     url: "https://ovam.vlaanderen.be/veelgestelde-vragen-over-het-asbestattest"
   - titel: "OVAM — Ik heb een asbestattest. Wat nu?"
@@ -22,6 +24,8 @@ bronnen:
 ---
 
 **Kort antwoord:** is je gebouw gebouwd vóór 2001, dan heb je een asbestattest nodig wanneer je het verkoopt of schenkt. Tegen 2032 moet elke eigenaar van zo'n gebouw er een hebben. Het asbest weghalen is voor een woning niet verplicht, maar het attest vertelt je wel wat er moet gebeuren om je woning asbestveilig te maken.
+
+Woon je in een appartementsgebouw van vóór 2001? Dan moet de vereniging van mede-eigenaars **uiterlijk 31 december 2026** een apart attest hebben voor de gemene delen. Lees [Asbestattest gemene delen: wat moet de VME doen?](/advies/asbestattest-gemene-delen)
 
 ## Wanneer heb je een asbestattest nodig?
 
@@ -52,9 +56,14 @@ OVAM rekent **59 euro** aan voor het afleveren van het attest. De asbestdeskundi
 
 Vraag offertes op bij meerdere deskundigen en vraag na of het nemen en analyseren van stalen in de prijs zit.
 
-## Wie maakt het attest op?
+## Asbestattest aanvragen: zo werkt het
 
-Alleen een **gecertificeerde asbestdeskundige inventarisatie** mag een asbestattest opmaken. OVAM publiceert de lijst van die deskundigen op haar website; je kiest zelf wie je inschakelt. Een aannemer die asbest verwijdert, maakt dus geen asbestattest op.
+Je vraagt een asbestattest niet aan bij OVAM of bij de gemeente, maar bij een asbestdeskundige. Alleen een **gecertificeerde asbestdeskundige inventarisatie** mag het onderzoek voor een asbestattest doen. Een aannemer die asbest verwijdert, maakt dus geen asbestattest op.
+
+1. **Kies een deskundige.** OVAM publiceert een lijst van bedrijven met gecertificeerde asbestdeskundigen. Je zoekt er op naam, gemeente of postcode en kiest zelf wie je inschakelt. Een vastgoedmakelaar of notaris kan je daarbij helpen.
+2. **Vraag een offerte.** Vraag uitdrukkelijk een prijs voor een asbestattest, niet voor een gewone asbestinventaris: niet elke asbestdeskundige is gecertificeerd voor het attest. Vraag ook na of het nemen en analyseren van stalen in de prijs zit.
+3. **Plaatsbezoek.** De deskundige onderzoekt ter plaatse alle gebouwen op het perceel en voert de gegevens in de databank van OVAM in. Een standaard attest kijkt alleen naar wat zichtbaar is; plan je werken, vraag dan een aanvullend onderzoek.
+4. **Het attest.** OVAM levert het asbestattest af als pdf. Je krijgt een kopie van de deskundige, en voor een woning vind je het ook terug in je Woningpas.
 
 ## Hoe lang is een asbestattest geldig?
 
@@ -97,6 +106,10 @@ Bij verkoop en schenking sinds 23 november 2022. Voor de gemene delen van een ap
 ### Wat kost een asbestattest?
 
 De asbestdeskundige bepaalt zijn prijs zelf, afhankelijk van de grootte en de ouderdom van de gebouwen, de verplaatsing en het aantal stalen. Daarbovenop rekent OVAM 59 euro voor het afleveren van het attest. Vraag offertes bij meerdere deskundigen en vraag na of de stalen in de prijs zitten.
+
+### Hoe vraag ik een asbestattest aan?
+
+Je kiest zelf een gecertificeerde asbestdeskundige uit de lijst van OVAM en vraagt een offerte voor een asbestattest. Na het plaatsbezoek voert de deskundige de gegevens in bij OVAM, en OVAM levert het attest af. Je krijgt het van de deskundige en vindt het voor een woning ook in je Woningpas.
 
 ### Heb ik een asbestattest nodig voor een appartement?
 

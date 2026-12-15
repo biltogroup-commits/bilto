@@ -52,6 +52,8 @@ Daarnaast bestaat er een Asbestcharter voor dakaannemers, van OVAM, Bouwunie en 
 
 Welke ophaling en premies er bestaan, lees je in [Asbestattest in Vlaanderen](/advies/asbestattest#welke-steun-bestaat-er).
 
+Ligt het asbestdak op een appartementsgebouw, dan hoort het bij de gemene delen. De vereniging van mede-eigenaars moet daarvoor uiterlijk 31 december 2026 een asbestattest hebben: zie [Asbestattest gemene delen](/advies/asbestattest-gemene-delen).
+
 ## Een nieuw dak
 
 Bilto plaatst nieuwe dakbedekking en dakisolatie. [Vraag een gratis offerte](/#contact) en stuur er gerust een foto van je huidige dak bij.
