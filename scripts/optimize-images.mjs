@@ -1,6 +1,7 @@
-// Maakt bij elke build WebP-versies van de foto's in public/images/ (services,
-// realisaties): <naam>.webp op volle breedte, <naam>-480.webp en <naam>-720.webp
-// voor gsm's (720 = scherm van 375 px met een pixeldichtheid van 2),
+// Maakt bij elke build WebP- en AVIF-versies van de foto's in public/images/
+// (services, realisaties): <naam>.webp/.avif op volle breedte, <naam>-480 en
+// <naam>-720 voor gsm's (720 = scherm van 375 px met een pixeldichtheid van 2);
+// AVIF is ~40 % kleiner, WebP blijft voor browsers zonder AVIF,
 // plus src/data/image-sizes.json met de echte afmetingen (width/height in de HTML
 // tegen verspringende lay-out). Beide zijn gegenereerd en staan in .gitignore.
 // Een nieuwe foto = enkel de .jpg toevoegen; de rest gebeurt hier.
@@ -29,17 +30,19 @@ for (const dir of dirs) {
     const base = src.replace(/\.jpe?g$/i, '');
     const { width, height } = await sharp(src).metadata();
     sizes[`/${dir.replace('public/', '')}/${file}`] = { width, height };
-    if (!(await newer(src, `${base}.webp`))) {
-      await sharp(src).webp({ quality: 74 }).toFile(`${base}.webp`);
-      made++;
-    }
-    for (const w of SMALL) {
-      if (width > w && !(await newer(src, `${base}-${w}.webp`))) {
-        await sharp(src).resize({ width: w }).webp({ quality: 72 }).toFile(`${base}-${w}.webp`);
+    for (const w of [...SMALL.filter((s) => width > s), null]) {
+      const out = w ? `${base}-${w}` : base;
+      const img = () => (w ? sharp(src).resize({ width: w }) : sharp(src));
+      if (!(await newer(src, `${out}.webp`))) {
+        await img().webp({ quality: w ? 72 : 74 }).toFile(`${out}.webp`);
+        made++;
+      }
+      if (!(await newer(src, `${out}.avif`))) {
+        await img().avif({ quality: 50, effort: 4 }).toFile(`${out}.avif`);
         made++;
       }
     }
   }
 }
 await writeFile(path.join(root, 'src/data/image-sizes.json'), JSON.stringify(sizes, null, 2) + '\n');
-console.log(`[images] ${Object.keys(sizes).length} foto's, ${made} WebP-bestanden aangemaakt`);
+console.log(`[images] ${Object.keys(sizes).length} foto's, ${made} WebP/AVIF-bestanden aangemaakt`);

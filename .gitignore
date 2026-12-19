@@ -31,4 +31,5 @@ src/data/instagram.json
 
 # Gegenereerd door scripts/optimize-images.mjs bij elke build.
 public/images/**/*.webp
+public/images/**/*.avif
 src/data/image-sizes.json
