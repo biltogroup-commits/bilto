@@ -1,14 +1,16 @@
 ---
 title: "Asbestattest in Vlaanderen: wanneer verplicht en wat daarna?"
-description: "Sinds 2022 verplicht bij verkoop, tegen 2032 voor elke eigenaar van een gebouw van vóór 2001. Wat het kost, hoe lang het geldig is en wat je daarna doet."
+description: "Verplicht bij verkoop sinds 2022, tegen 2032 voor elk gebouw van vóór 2001. Wat het kost (gemiddeld 500 à 550 euro voor een woning), aanvragen en geldigheid."
 gepubliceerd: 2026-11-06
-gecontroleerd: 2026-12-15
+gecontroleerd: 2026-12-19
 diensten: [asbestverwijdering, dakwerken, renovatie]
 bronnen:
   - titel: "OVAM — Het asbestattest voor de gemene delen"
     url: "https://ovam.vlaanderen.be/gemene-delen"
   - titel: "OVAM — Wanneer heb ik een asbestattest nodig?"
     url: "https://ovam.vlaanderen.be/heb-ik-een-asbestattest-nodig"
+  - titel: "VRT NWS — Prijs van het verplichte asbestattest loopt sterk uiteen (23 juni 2023)"
+    url: "https://www.vrt.be/vrtnws/nl/2023/06/23/prijs-asbestattest/"
   - titel: "OVAM — Zoek een geschikte asbestdeskundige"
     url: "https://ovam.vlaanderen.be/hoe-kan-ik-een-asbestattest-verkrijgen-"
   - titel: "OVAM — Veelgestelde vragen over het asbestattest"
@@ -52,9 +54,13 @@ Het **bouwjaar uit het kadaster** telt. Ook een woning van vóór 2001 die na 20
 
 ## Wat kost een asbestattest? Prijs en kosten
 
-OVAM rekent **59 euro** aan voor het afleveren van het attest. De asbestdeskundige rekent die door op zijn factuur. De prijs van het onderzoek zelf bepaalt de deskundige: die hangt af van de grootte en de ouderdom van de gebouwen, de verplaatsing en het aantal stalen dat geanalyseerd moet worden.
+Er is geen vaste prijs. Volgens OVAM kostte een asbestattest in 2023 gemiddeld **500 tot 550 euro voor een gewone gezinswoning** en **400 tot 450 euro voor een appartement** (cijfers uit VRT NWS, juni 2023).
 
-Vraag offertes op bij meerdere deskundigen en vraag na of het nemen en analyseren van stalen in de prijs zit.
+De verschillen tussen deskundigen zijn groot. VRT NWS vroeg in 2023 een offerte bij 15 asbestdeskundigen voor dezelfde vrijstaande woning van 200 m² uit 1962: de goedkoopste vroeg 520 euro, de duurste 969 euro.
+
+Daarin zit ook de **59 euro** die OVAM aanrekent voor het afleveren van het attest; de asbestdeskundige rekent die door op zijn factuur. De rest bepaalt de deskundige zelf: die hangt af van de grootte en de ouderdom van de gebouwen, de verplaatsing en het aantal stalen dat geanalyseerd moet worden.
+
+Vraag dus offertes op bij meerdere deskundigen en vraag na of het nemen en analyseren van stalen in de prijs zit.
 
 ## Asbestattest aanvragen: zo werkt het
 
@@ -105,7 +111,7 @@ Bij verkoop en schenking sinds 23 november 2022. Voor de gemene delen van een ap
 
 ### Wat kost een asbestattest?
 
-De asbestdeskundige bepaalt zijn prijs zelf, afhankelijk van de grootte en de ouderdom van de gebouwen, de verplaatsing en het aantal stalen. Daarbovenop rekent OVAM 59 euro voor het afleveren van het attest. Vraag offertes bij meerdere deskundigen en vraag na of de stalen in de prijs zitten.
+Volgens OVAM gemiddeld 500 tot 550 euro voor een gewone gezinswoning en 400 tot 450 euro voor een appartement (cijfers van 2023). De asbestdeskundige bepaalt zijn prijs zelf, afhankelijk van de grootte en de ouderdom van de gebouwen, de verplaatsing en het aantal stalen; de 59 euro van OVAM voor het afleveren van het attest komt op zijn factuur. Vraag offertes bij meerdere deskundigen en vraag na of de stalen in de prijs zitten.
 
 ### Hoe vraag ik een asbestattest aan?
 
