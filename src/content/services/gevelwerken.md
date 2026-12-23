@@ -18,5 +18,6 @@ elkaar uit, van isolatie tot de finale afwerklaag.
 
 - **Premie voor gevelisolatie.** Sinds 1 maart 2026 alleen nog voor eigenaar-bewoners in inkomenscategorie 3 of 4, of verhuur via een woonmaatschappij: 35 of 50% van de factuur, met een maximum van 3.500 of 5.000 euro. Isolatie aan de buitenkant moet een Rd-waarde van minstens 3 m²K/W hebben. Je krijgt de premie maar één keer per 5 jaar.
 - **Crepi telt mee met isolatie.** De crepi-afwerking komt alleen in aanmerking als je de gevel aan de buitenkant isoleert. Bij spouwmuurisolatie of isolatie aan de binnenkant niet. Meer in [Premie voor dak- en gevelisolatie](/advies/premie-dak-gevelisolatie).
+- **Crepi zonder vergunning?** Beschadigd pleisterwerk vervangen of je gevel schilderen mag zonder vergunning. Gevelisolatie met crepi meestal ook, tot 26 cm dik, maar niet als je voorgevel aan de stoep grenst. De uitzonderingen, de soorten pleister en het onderhoud lees je in [Crepi op je gevel](/advies/crepi-gevel).
 - **6% btw.** Voor een woning die minstens tien jaar in gebruik is, als de aannemer de werken en het materiaal rechtstreeks aan jou factureert. Zie [6% btw bij renovatie](/advies/btw-6-procent-renovatie).
 - **Gevel in asbestcement?** Die mag je niet ontmossen, afschuren of coaten. Lees [wat wel mag](/advies/asbestdak-vervangen).

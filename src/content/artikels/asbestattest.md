@@ -4,6 +4,7 @@ description: "Verplicht bij verkoop sinds 2022, tegen 2032 voor elk gebouw van v
 gepubliceerd: 2026-11-06
 gecontroleerd: 2026-12-19
 diensten: [asbestverwijdering, dakwerken, renovatie]
+uitgelicht: true
 bronnen:
   - titel: "OVAM — Het asbestattest voor de gemene delen"
     url: "https://ovam.vlaanderen.be/gemene-delen"
@@ -27,7 +28,7 @@ bronnen:
 
 **Kort antwoord:** is je gebouw gebouwd vóór 2001, dan heb je een asbestattest nodig wanneer je het verkoopt of schenkt. Tegen 2032 moet elke eigenaar van zo'n gebouw er een hebben. Het asbest weghalen is voor een woning niet verplicht, maar het attest vertelt je wel wat er moet gebeuren om je woning asbestveilig te maken.
 
-Woon je in een appartementsgebouw van vóór 2001? Dan moet de vereniging van mede-eigenaars **uiterlijk 31 december 2026** een apart attest hebben voor de gemene delen. Lees [Asbestattest gemene delen: wat moet de VME doen?](/advies/asbestattest-gemene-delen)
+Woon je in een appartementsgebouw van vóór 2001? Dan heeft de vereniging van mede-eigenaars een apart attest nodig voor de gemene delen, met als deadline **31 december 2026**. Lees [Asbestattest gemene delen: verplicht vanaf 2027](/advies/asbestattest-gemene-delen).
 
 ## Wanneer heb je een asbestattest nodig?
 
@@ -46,9 +47,9 @@ Het **bouwjaar uit het kadaster** telt. Ook een woning van vóór 2001 die na 20
 ## De belangrijke data
 
 - **23 november 2022:** verplicht bij verkoop en schenking.
-- **31 december 2026:** uiterlijk dan moet elke vereniging van mede-eigenaars (VME) een apart asbestattest hebben voor de gemene delen van een appartementsgebouw. Vanaf 1 januari 2027 krijgt de koper van een appartement beide attesten. Meer in [Asbestattest voor de gemene delen](/advies/asbestattest-gemene-delen).
-- **2030:** verhuurders moeten een asbestattest hebben bij een nieuw huurcontract. OVAM vermeldt dat deze decreetswijziging nog loopt.
-- **2032:** elke eigenaar van een gebouw van vóór 2001 moet een asbestattest hebben.
+- **31 december 2026:** deadline voor elke vereniging van mede-eigenaars (VME) om een apart asbestattest te hebben voor de gemene delen van een appartementsgebouw. Vanaf 1 januari 2027 krijgt de koper van een appartement beide attesten. Meer in [Asbestattest voor de gemene delen](/advies/asbestattest-gemene-delen).
+- **2030:** verplicht bij een nieuw huurcontract voor een woning. Ook gebouwen waar werknemers werken, onderwijsgebouwen en gebouwen voor jeugd en recreatie moeten dan een attest hebben. Volgens OVAM werd de deadline voor die gebouwen vervroegd van 2032 naar 2030.
+- **2032:** elke andere eigenaar van een gebouw van vóór 2001 moet een asbestattest hebben.
 - **2034:** de Vlaamse overheid wil dan het meest risicovolle asbest weg hebben, zoals asbestcementen dak- en gevelbekleding. Voor particulieren is dat een streefdoel, geen verplichting.
 - **2040:** Vlaanderen wil volledig asbestveilig zijn.
 
@@ -96,7 +97,7 @@ Ga je renoveren, dan is dat het goede moment om asbest mee te verwijderen. Een s
 ## Welke steun bestaat er?
 
 - **Ophaling aan huis:** via je gemeente of afvalintercommunale laat je asbestcement ophalen met zakken (30 of 40 euro) of een container (170 euro). Op de website van OVAM vind je met je postcode welk project bij jou loopt.
-- **Mijn VerbouwPremie:** isoleer je tegelijk het dak, dan krijg je 8 euro per m² extra voor de asbestverwijdering door een aannemer. Sinds 1 maart 2026 kan dat alleen nog voor eigenaar-bewoners in inkomenscategorie 3 en 4 en voor verhuurders via een woonmaatschappij. Meer uitleg in [Premie voor dak- en gevelisolatie in 2026](/advies/premie-dak-gevelisolatie).
+- **Mijn VerbouwPremie:** isoleer je tegelijk het dak, dan krijg je 8 euro per m² extra voor de asbestverwijdering door een aannemer. Sinds 1 maart 2026 kan dat alleen nog voor eigenaar-bewoners in inkomenscategorie 3 en 4 en voor verhuurders via een woonmaatschappij. Meer uitleg in [Premie voor dak- en gevelisolatie](/advies/premie-dak-gevelisolatie).
 - **Premie van Fluvius voor niet-verwarmde gebouwen:** voor een asbestdak op een losstaand, niet-verwarmd gebouw zoals een garage, schuur of stal, als je daarna zonnepanelen legt op minstens 10% van de verwijderde dakoppervlakte. Je kan de premie aanvragen tot 31 december 2029. Volgens OVAM moet een aannemer met een opleidingsattest "eenvoudige handelingen" het asbest verwijderen.
 
 ## Kort: veelgestelde vragen
@@ -107,7 +108,11 @@ Ja, als je een gebouw van vóór 2001 verkoopt of schenkt. Tegen 2032 moet elke 
 
 ### Vanaf wanneer is een asbestattest verplicht?
 
-Bij verkoop en schenking sinds 23 november 2022. Voor de gemene delen van een appartementsgebouw uiterlijk op 31 december 2026. Voor elk gebouw van vóór 2001 tegen 2032.
+Bij verkoop en schenking sinds 23 november 2022. Voor de gemene delen van een appartementsgebouw vanaf 1 januari 2027. Bij een nieuw huurcontract voor een woning vanaf 2030. Voor elk ander gebouw van vóór 2001 tegen 2032.
+
+### Heb ik een asbestattest nodig bij verhuur?
+
+Vanaf 2030 wel, als je een nieuw huurcontract afsluit voor een woning van vóór 2001. Heb je nu al een asbestattest, dan moet je er je huurder een kopie van geven.
 
 ### Wat kost een asbestattest?
 
@@ -119,7 +124,7 @@ Je kiest zelf een gecertificeerde asbestdeskundige uit de lijst van OVAM en vraa
 
 ### Heb ik een asbestattest nodig voor een appartement?
 
-Ja. Verkoop of schenk je een appartement in een gebouw van vóór 2001, dan heb je een attest nodig voor je eigen appartement. Daarnaast moet de vereniging van mede-eigenaars uiterlijk op 31 december 2026 een apart attest hebben voor de gemene delen, en vanaf 2027 geef je bij de verkoop beide attesten aan de koper. Zie [Asbestattest voor de gemene delen](/advies/asbestattest-gemene-delen).
+Ja. Verkoop of schenk je een appartement in een gebouw van vóór 2001, dan heb je een attest nodig voor je eigen appartement. De vereniging van mede-eigenaars heeft daarnaast een apart attest nodig voor de gemene delen. Vanaf 1 januari 2027 geef je bij de verkoop beide attesten aan de koper. Zie [Asbestattest voor de gemene delen](/advies/asbestattest-gemene-delen).
 
 ### Heb ik een asbestattest nodig bij een schenking?
 

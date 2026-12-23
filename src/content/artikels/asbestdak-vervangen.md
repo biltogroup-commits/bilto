@@ -52,7 +52,7 @@ Daarnaast bestaat er een Asbestcharter voor dakaannemers, van OVAM, Bouwunie en 
 
 Welke ophaling en premies er bestaan, lees je in [Asbestattest in Vlaanderen](/advies/asbestattest#welke-steun-bestaat-er).
 
-Ligt het asbestdak op een appartementsgebouw, dan hoort het bij de gemene delen. De vereniging van mede-eigenaars moet daarvoor uiterlijk 31 december 2026 een asbestattest hebben: zie [Asbestattest gemene delen](/advies/asbestattest-gemene-delen).
+Ligt het asbestdak op een appartementsgebouw, dan hoort het bij de gemene delen. De vereniging van mede-eigenaars heeft daarvoor een apart asbestattest nodig, verplicht vanaf 2027: zie [Asbestattest gemene delen](/advies/asbestattest-gemene-delen).
 
 ## Een nieuw dak
 

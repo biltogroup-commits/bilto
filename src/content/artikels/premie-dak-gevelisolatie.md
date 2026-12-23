@@ -1,8 +1,8 @@
 ---
-title: "Premie voor dak- en gevelisolatie in 2026: wie krijgt nog iets?"
-description: "Sinds 1 maart 2026 krijgen enkel lagere en middeninkomens nog Mijn VerbouwPremie voor dak- en gevelisolatie. Bedragen, inkomensgrenzen en voorwaarden."
+title: "Premie dak- en gevelisolatie 2026–2027: voor wie?"
+description: "Enkel lagere en middeninkomens krijgen nog Mijn VerbouwPremie voor dak- en gevelisolatie. Bedragen, voorwaarden en inkomensgrenzen voor 2026 en 2027."
 gepubliceerd: 2026-11-10
-gecontroleerd: 2026-11-10
+gecontroleerd: 2026-12-24
 diensten: [dakwerken, gevelwerken, asbestverwijdering]
 bronnen:
   - titel: "Vlaanderen.be — Wijzigingen Mijn VerbouwPremie vanaf 2026"
@@ -31,11 +31,25 @@ Wat telt, is de **datum van je premieaanvraag**, niet de datum van de werken.
 
 ## In welke inkomenscategorie zit je?
 
-De grenzen voor aanvragen in 2026, op basis van het laatst beschikbare aanslagbiljet van de eigenaars die in de woning wonen en hun wettelijke partner:
+Dat hangt af van je belastbaar inkomen op het laatst beschikbare aanslagbiljet. Het inkomen van alle eigenaars die in de woning wonen en van hun wettelijke partner telt mee. In 2027 liggen de grenzen hoger dan in 2026. De datum van je aanvraag bepaalt welke voor jou gelden.
 
-- **Alleenstaande:** categorie 4 tot en met 24.750 euro, categorie 3 meer dan 24.750 tot en met 43.240 euro.
-- **Alleenstaande met één persoon ten laste, of een koppel:** categorie 4 tot en met 37.110 euro, categorie 3 meer dan 37.110 tot en met 60.520 euro.
-- **Per (bijkomende) persoon ten laste** stijgen de grenzen met 4.420 euro.
+**Aanvraag in 2027** (1 januari tot en met 31 december):
+
+| | Categorie 4 | Categorie 3 |
+|---|---|---|
+| Alleenstaande | tot 25.870 euro | tot 45.200 euro |
+| Alleenstaande met 1 persoon ten laste, of koppel | tot 38.790 euro | tot 63.260 euro |
+| Per (bijkomende) persoon ten laste | + 4.620 euro | + 4.620 euro |
+
+**Aanvraag in 2026** (tot en met 31 december):
+
+| | Categorie 4 | Categorie 3 |
+|---|---|---|
+| Alleenstaande | tot 24.750 euro | tot 43.240 euro |
+| Alleenstaande met 1 persoon ten laste, of koppel | tot 37.110 euro | tot 60.520 euro |
+| Per (bijkomende) persoon ten laste | + 4.420 euro | + 4.420 euro |
+
+Zit je net boven een grens van 2026, dan kan je in 2027 met hetzelfde inkomen wel een premie krijgen, of een hogere.
 
 Heb je een tweede woning of bouwgrond volledig in volle eigendom, dan kom je automatisch in categorie 1 terecht.
 
@@ -70,7 +84,7 @@ Heb je een tweede woning of bouwgrond volledig in volle eigendom, dan kom je aut
 - Je vraagt de premie aan **nadat de werken klaar zijn**, met de eindfactuur. Die factuur mag bij de aanvraag niet ouder zijn dan 2 jaar.
 - Bewaar alle documenten, betalingsbewijzen en foto's van voor en na de werken tot 2 jaar na de uitbetaling.
 
-Je vraagt de premie aan via Mijn VerbouwLoket. Op vlaanderen.be staat een simulator waarmee je vooraf je bedrag kan berekenen.
+Je vraagt de premie aan via Mijn VerbouwLoket. Op vlaanderen.be staat voor 2026 en voor 2027 een simulator waarmee je vooraf je bedrag berekent.
 
 ## Dak of gevel laten isoleren
 

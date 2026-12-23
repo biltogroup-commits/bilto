@@ -40,6 +40,9 @@ const artikels = defineCollection({
     gepubliceerd: z.coerce.date(),
     gecontroleerd: z.coerce.date(),
     diensten: z.array(z.string()).default([]),
+    // Vast bovenaan in het Advies-blok op de homepage, ook als er nieuwere
+    // artikels bijkomen (één artikel tegelijk).
+    uitgelicht: z.boolean().default(false),
     bronnen: z.array(z.object({ titel: z.string(), url: z.url() })).min(1),
   }),
 });

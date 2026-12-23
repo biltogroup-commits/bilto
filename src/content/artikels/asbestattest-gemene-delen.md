@@ -1,8 +1,8 @@
 ---
-title: "Asbestattest gemene delen: wat moet de VME doen vóór 2027?"
-description: "Elke VME van een gebouw van vóór 2001 heeft uiterlijk 31 december 2026 een asbestattest voor de gemene delen nodig. Zonder attest blokkeert vanaf 2027 de verkoop."
+title: "Asbestattest gemene delen: verplicht vanaf 2027"
+description: "Elke VME van een gebouw van vóór 2001 heeft een asbestattest voor de gemene delen nodig. Zonder attest kan je vanaf 2027 geen appartement verkopen."
 gepubliceerd: 2026-12-06
-gecontroleerd: 2026-12-06
+gecontroleerd: 2026-12-24
 diensten: [asbestverwijdering, dakwerken, renovatie]
 bronnen:
   - titel: "OVAM — Het asbestattest voor de gemene delen"
@@ -13,9 +13,15 @@ bronnen:
     url: "https://ovam.vlaanderen.be/veelgestelde-vragen-over-het-asbestattest"
 ---
 
-**Kort antwoord:** staat je appartementsgebouw er al van vóór 2001, dan moet de vereniging van mede-eigenaars (VME) **uiterlijk op 31 december 2026** een asbestattest hebben voor de gemene delen. Vanaf 1 januari 2027 moet de verkoper van een appartement de koper twee attesten geven: dat van het appartement zelf en dat van de gemene delen. Ontbreekt dat tweede attest, dan wordt de verkoop geblokkeerd.
+**Kort antwoord:** staat je appartementsgebouw er al van vóór 2001, dan heeft de vereniging van mede-eigenaars (VME) een apart asbestattest nodig voor de gemene delen, ook gemeenschappelijke delen genoemd. De deadline is **31 december 2026**. Vanaf 1 januari 2027 geeft de verkoper van een appartement twee attesten aan de koper: dat van het appartement zelf en dat van de gemene delen. Ontbreekt het tweede, dan wordt de verkoop geblokkeerd.
 
 Midden november 2026 had volgens OVAM nog maar 43% van de Vlaamse VME's het attest.
+
+## Nog geen attest na de deadline?
+
+De verplichting blijft gelden. Vanaf 1 januari 2027 raakt elke verkoop in het gebouw geblokkeerd zolang het attest er niet is, dus ook die van een buur. Stel daarom zo snel mogelijk een gecertificeerde asbestdeskundige aan. OVAM waarschuwt dat de wachttijden rond de deadline oplopen en dat de tarieven dan hoger kunnen liggen.
+
+Heeft de VME het attest al? Dan krijgt elke kandidaat-koper het te zien, ook bij een verkoop vóór 2027.
 
 ## Wat zijn de gemene delen?
 
@@ -49,8 +55,6 @@ De syndicus moet de VME tijdig op de hoogte brengen van de verplichting. Beslist
 ## Wat kost het?
 
 De asbestdeskundige bepaalt zelf zijn prijs. Die hangt af van de tijd voor voorbereiding en plaatsbezoek, de verplaatsing en het aantal stalen. Een groot of oud gebouw kost dus meer. Daarbovenop vraagt OVAM een retributie van 59 euro per attest, die de deskundige op zijn factuur doorrekent.
-
-Wacht niet te lang. OVAM waarschuwt dat de wachttijden bij de deskundigen oplopen naarmate de deadline nadert, en dat de tarieven in die periode hoger kunnen liggen.
 
 ## Plannen jullie een renovatie?
 
