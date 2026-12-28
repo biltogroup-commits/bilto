@@ -1,6 +1,6 @@
 // Realisaties-sectie. Alle kaarten tonen werffoto's van Bilto, behalve het
-// kabeltracé en het pleisterwerk (tijdelijke beelden: vervang ze zodra er een
-// projectfoto is, enkel `image.src` moet ernaar wijzen).
+// pleisterwerk (tijdelijk beeld: vervang het zodra er een projectfoto is, enkel
+// `image.src` moet ernaar wijzen). Geen kabelwerken: daar zijn geen foto's van.
 //
 // Een plaatsnaam staat er enkel bij als de gemeente bevestigd is. Zo'n project
 // kan een eigen pagina krijgen (src/content/projecten/) via `href`.
@@ -8,7 +8,6 @@ export const galleryFilters = [
   { label: 'Alles', value: 'alles' },
   { label: 'Dakwerken', value: 'dakwerken' },
   { label: 'Gevelwerken', value: 'gevelwerken' },
-  { label: 'Kabelwerken', value: 'kabelwerken' },
   { label: 'Renovatie', value: 'renovatie' },
   { label: 'Pleisterwerken', value: 'pleisterwerken' },
 ] as const;
@@ -53,11 +52,6 @@ export const galleryItems: GalleryItem[] = [
     image: { label: 'Gevelisolatie met crepi', ratio: '4:3' as const, src: '/images/realisaties/gevelisolatie-gent.jpg' },
   },
   {
-    title: 'Kabeltracé nutsvoorzieningen',
-    category: 'kabelwerken',
-    image: { label: 'Kabeltracé nutsvoorzieningen', ratio: '4:3' as const, src: '/images/realisaties/kabeltrace-nutsvoorzieningen.jpg' },
-  },
-  {
     title: 'Crepi-afwerking nieuwbouw',
     category: 'gevelwerken',
     image: { label: 'Crepi-afwerking nieuwbouw', ratio: '4:3' as const, src: '/images/realisaties/crepi-waasland.jpg' },
@@ -69,12 +63,12 @@ export const galleryItems: GalleryItem[] = [
   },
 ];
 
-// Voor/na-vergelijking: dezelfde woning in Zwijnaarde. De na-foto is in
-// perspectief gelijkgelegd met de voor-foto, verder niet bewerkt.
+// Voor/na-vergelijking — vervanging van de dakbedekking. Tijdelijke
+// illustratie (hetzelfde pand, gelijk uitgelijnd op het dak na); vervangen
+// door voor/na-foto's van één werf zodra die er zijn.
 export const beforeAfter = {
-  title: 'Voor & na: van baksteen naar crepi in Zwijnaarde',
+  title: 'Voor & na — vervanging van de dakbedekking',
   hint: 'Sleep de lijn om te vergelijken',
-  before: { src: '/images/realisaties/zwijnaarde-crepi-voor.jpg', alt: 'Voor: gevel in rode baksteen' },
-  after: { src: '/images/realisaties/zwijnaarde-crepi-na.jpg', alt: 'Na: gevelisolatie met lichte crepi' },
-  link: { label: 'Bekijk het project', href: '/realisaties/gevelisolatie-crepi-zwijnaarde' },
+  before: { label: 'VOOR', src: '/images/realisaties/dakrenovatie-voor.jpg' },
+  after: { label: 'NA', src: '/images/realisaties/dakrenovatie-na.jpg' },
 };
