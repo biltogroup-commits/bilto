@@ -12,7 +12,7 @@ image:
 
 Vlakke muren en plafonds zijn de basis van elke afwerking. Bilto pleistert
 binnenwanden en plafonds strak en gelijkmatig, klaar om direct te
-schilderen of te behangen.
+schilderen of te behangen, in Lokeren en de rest van Oost- en West-Vlaanderen.
 
 ## Goed om te weten
 

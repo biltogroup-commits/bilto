@@ -47,4 +47,18 @@ const artikels = defineCollection({
   }),
 });
 
-export const collections = { services, artikels };
+// Projecten (/realisaties/{slug}): echte werven met eigen foto's per stap.
+// Enkel de gemeente, nooit een adres of een klantnaam.
+const projecten = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/projecten' }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    gemeente: z.string(),
+    diensten: z.array(z.string()).min(1),
+    foto: z.object({ src: z.string(), alt: z.string() }),
+    stappen: z.array(z.object({ titel: z.string(), tekst: z.string(), src: z.string(), alt: z.string() })).min(1),
+  }),
+});
+
+export const collections = { services, artikels, projecten };

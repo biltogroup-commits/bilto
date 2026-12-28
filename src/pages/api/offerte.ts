@@ -29,8 +29,8 @@ export const POST: APIRoute = async ({ request, url }) => {
 
   const verstuurd = await verstuurAanvraag({ naam, telefoon, type, bericht });
 
+  // Geen persoonsgegevens in de URL: die komt in logs en browsergeschiedenis.
   const redirectUrl = new URL('/offerte-bedankt', url);
-  redirectUrl.searchParams.set('naam', naam);
   if (verstuurd) redirectUrl.searchParams.set('status', 'verstuurd');
   return Response.redirect(redirectUrl, 303);
 };

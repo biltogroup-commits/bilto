@@ -13,7 +13,8 @@ image:
 
 Of het nu gaat om een nieuwbouw of een grondige verbouwing: Bilto begeleidt
 het project van ruwbouw tot afwerking, met één vaste ploeg en één planning.
-Zo hoef je zelf geen verschillende vakmensen te coördineren.
+Zo hoef je zelf geen verschillende vakmensen te coördineren. Bilto is gevestigd in Lokeren en verbouwt woningen in Oost- en
+West-Vlaanderen.
 
 ## Goed om te weten
 

@@ -1,0 +1,93 @@
+---
+// Projectpagina's: /realisaties/{slug}, één Markdown-bestand per project in
+// src/content/projecten/. Enkel echte projecten met eigen foto's en een
+// bevestigde gemeente; nooit een straat, huisnummer of naam van de klant.
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Container from '../../components/Container.astro';
+import PageTitle from '../../components/PageTitle.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import DienstenLinks from '../../components/DienstenLinks.astro';
+import ResponsiveImg from '../../components/ResponsiveImg.astro';
+import { getArtikels } from '../../lib/content';
+import { company } from '../../data/company';
+
+export async function getStaticPaths() {
+  const projecten = await getCollection('projecten');
+  return projecten.map((project) => ({ params: { slug: project.id }, props: { project } }));
+}
+
+const { project } = Astro.props;
+const { Content } = await render(project);
+const { title, description, diensten, foto, stappen } = project.data;
+const artikels = (await getArtikels()).filter((artikel) => artikel.data.diensten.some((d) => diensten.includes(d)));
+---
+
+<BaseLayout title={`${title} — Bilto`} {description} image={foto.src}>
+  <article class="bg-white py-section lg:py-section-lg">
+    <Container>
+      <div class="max-w-2xl">
+        <Breadcrumbs items={[{ label: 'Realisaties', href: '/#realisaties' }, { label: title }]} class="mb-6" />
+        <PageTitle>{title}</PageTitle>
+        <div class="prose-bilto mt-6 text-[18px] leading-relaxed text-neutral-700">
+          <Content />
+        </div>
+      </div>
+
+      <h2 class="mt-12 text-[26px] font-extrabold tracking-[-0.02em] text-heading">Het project in {stappen.length} stappen</h2>
+      <ol class="mt-6 grid grid-cols-1 gap-8 nav:grid-cols-2">
+        {
+          stappen.map((stap, index) => (
+            <li>
+              <ResponsiveImg
+                src={stap.src}
+                alt={stap.alt}
+                loading={index === 0 ? 'eager' : 'lazy'}
+                sizes="(min-width: 1180px) 560px, (min-width: 900px) 50vw, calc(100vw - 40px)"
+                class="aspect-[4/3] w-full rounded-card object-cover"
+              />
+              <h3 class="mt-4 text-[18px] font-bold text-heading">
+                {index + 1}. {stap.titel}
+              </h3>
+              <p class="mt-1 text-[16px] leading-relaxed text-neutral-700">{stap.tekst}</p>
+            </li>
+          ))
+        }
+      </ol>
+
+      <div class="mt-12 max-w-2xl border-t border-neutral-100 pt-8">
+        <h2 class="text-[22px] font-bold text-heading">Ook plannen voor je woning?</h2>
+        <p class="mt-2 text-[16px] leading-relaxed text-neutral-700">
+          Beschrijf kort wat je wil laten doen. Foto's van je woning mail je naar{' '}
+          <a href={company.emailHref} class="font-semibold text-heading underline decoration-gold underline-offset-[3px]">{company.email}</a>.
+        </p>
+        <a
+          href="/#contact"
+          class="mt-6 inline-block rounded-card bg-gold px-[26px] py-[17px] text-[15px] font-bold text-ink transition-all duration-200 hover:-translate-y-0.5 hover:bg-gold-hover hover:shadow-[0_14px_32px_var(--color-gold-glow)] active:translate-y-0"
+        >
+          Gratis offerte
+        </a>
+        {
+          artikels.length > 0 && (
+            <>
+              <h2 class="mt-10 text-[18px] font-bold text-heading">Lees ook</h2>
+              <ul class="mt-3 grid gap-2">
+                {artikels.map((artikel) => (
+                  <li>
+                    <a
+                      href={`/advies/${artikel.id}`}
+                      class="inline-block py-1 text-[16px] font-semibold leading-snug text-heading underline decoration-gold/40 underline-offset-4 transition-colors hover:decoration-gold"
+                    >
+                      {artikel.data.title}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )
+        }
+      </div>
+    </Container>
+  </article>
+  <DienstenLinks eyebrow="Bilto helpt" titel="Dienst bij dit project" alleen={diensten} />
+</BaseLayout>

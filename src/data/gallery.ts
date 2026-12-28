@@ -1,11 +1,9 @@
-// Realisaties-sectie. Drie items (dakrenovatie, gevelisolatie, crepi-afwerking)
-// tonen werffoto's van Bilto; de andere zijn tijdelijke illustraties. Vervang
-// ze per item zodra er een projectfoto is; het bestand hoeft niet dezelfde
-// naam te hebben, enkel `image.src` moet ernaar wijzen.
+// Realisaties-sectie. Alle kaarten tonen werffoto's van Bilto, behalve het
+// kabeltracé en het pleisterwerk (tijdelijke beelden: vervang ze zodra er een
+// projectfoto is, enkel `image.src` moet ernaar wijzen).
 //
-// Geen `place`-veld: een plaatsnaam naast een foto is een concrete
-// locatieclaim. De kaart toont in plaats daarvan de categorie (dezelfde
-// classificatie als de filterknoppen).
+// Een plaatsnaam staat er enkel bij als de gemeente bevestigd is. Zo'n project
+// kan een eigen pagina krijgen (src/content/projecten/) via `href`.
 export const galleryFilters = [
   { label: 'Alles', value: 'alles' },
   { label: 'Dakwerken', value: 'dakwerken' },
@@ -15,11 +13,39 @@ export const galleryFilters = [
   { label: 'Pleisterwerken', value: 'pleisterwerken' },
 ] as const;
 
-export const galleryItems = [
+interface GalleryItem {
+  title: string;
+  category: string;
+  image: { label: string; ratio: '4:3'; src: string };
+  href?: string;
+}
+
+export const galleryItems: GalleryItem[] = [
+  {
+    title: 'Gevelisolatie met crepi in Zwijnaarde',
+    category: 'gevelwerken',
+    image: { label: 'Woning in Zwijnaarde met nieuwe lichte crepi en donkere plint', ratio: '4:3' as const, src: '/images/realisaties/zwijnaarde-crepi-afgewerkt.jpg' },
+    href: '/realisaties/gevelisolatie-crepi-zwijnaarde',
+  },
+  {
+    title: 'Nieuwe dakpannen',
+    category: 'dakwerken',
+    image: { label: 'Dak met nieuwe donkere dakpannen, rechts nog de panlatten', ratio: '4:3' as const, src: '/images/realisaties/nieuwe-dakpannen.jpg' },
+  },
+  {
+    title: 'Dak en achtergevel van een rijwoning',
+    category: 'renovatie',
+    image: { label: 'Rijwoning met nieuw onderdak, dakraam en isolatieplaten op de achtergevel', ratio: '4:3' as const, src: '/images/realisaties/dak-gevelrenovatie-rijwoning.jpg' },
+  },
   {
     title: 'Dakrenovatie',
     category: 'dakwerken',
     image: { label: 'Dakrenovatie', ratio: '4:3' as const, src: '/images/realisaties/dakrenovatie-lokeren.jpg' },
+  },
+  {
+    title: 'Crepi in grijs',
+    category: 'gevelwerken',
+    image: { label: 'Grijze crepi met korrelstructuur rond de raamopening', ratio: '4:3' as const, src: '/images/realisaties/crepi-grijs.jpg' },
   },
   {
     title: 'Gevelisolatie met crepi',
@@ -32,43 +58,23 @@ export const galleryItems = [
     image: { label: 'Kabeltracé nutsvoorzieningen', ratio: '4:3' as const, src: '/images/realisaties/kabeltrace-nutsvoorzieningen.jpg' },
   },
   {
-    title: 'Volledige woningrenovatie',
-    category: 'renovatie',
-    image: { label: 'Volledige woningrenovatie', ratio: '4:3' as const, src: '/images/realisaties/volledige-woningrenovatie.jpg' },
+    title: 'Crepi-afwerking nieuwbouw',
+    category: 'gevelwerken',
+    image: { label: 'Crepi-afwerking nieuwbouw', ratio: '4:3' as const, src: '/images/realisaties/crepi-waasland.jpg' },
   },
   {
     title: 'Pleisterwerk binnenafwerking',
     category: 'pleisterwerken',
     image: { label: 'Pleisterwerk binnenafwerking', ratio: '4:3' as const, src: '/images/realisaties/pleisterwerk-aalst.jpg' },
   },
-  {
-    title: 'Dakreiniging en herstelling',
-    category: 'dakwerken',
-    image: { label: 'Dakreiniging en herstelling', ratio: '4:3' as const, src: '/images/realisaties/dakreiniging-herstelling.jpg' },
-  },
-  {
-    title: 'Crepi-afwerking nieuwbouw',
-    category: 'gevelwerken',
-    image: { label: 'Crepi-afwerking nieuwbouw', ratio: '4:3' as const, src: '/images/realisaties/crepi-waasland.jpg' },
-  },
-  {
-    title: 'Kabelwerken bij verkaveling',
-    category: 'kabelwerken',
-    image: { label: 'Kabelwerken bij verkaveling', ratio: '4:3' as const, src: '/images/realisaties/kabelwerken-verkaveling.jpg' },
-  },
-  {
-    title: 'Verbouwing tot open leefruimte',
-    category: 'renovatie',
-    image: { label: 'Verbouwing tot open leefruimte', ratio: '4:3' as const, src: '/images/realisaties/open-leefruimte.jpg' },
-  },
-] as const;
+];
 
-// Voor/na-vergelijking — vervanging van de dakbedekking. Tijdelijke
-// illustratie (hetzelfde pand, gelijk uitgelijnd op het dak na); vervangen
-// door voor/na-foto's van één werf zodra die er zijn.
+// Voor/na-vergelijking: dezelfde woning in Zwijnaarde. De na-foto is in
+// perspectief gelijkgelegd met de voor-foto, verder niet bewerkt.
 export const beforeAfter = {
-  title: 'Voor & na — vervanging van de dakbedekking',
+  title: 'Voor & na: van baksteen naar crepi in Zwijnaarde',
   hint: 'Sleep de lijn om te vergelijken',
-  before: { label: 'VOOR', src: '/images/realisaties/dakrenovatie-voor.jpg' },
-  after: { label: 'NA', src: '/images/realisaties/dakrenovatie-na.jpg' },
+  before: { src: '/images/realisaties/zwijnaarde-crepi-voor.jpg', alt: 'Voor: gevel in rode baksteen' },
+  after: { src: '/images/realisaties/zwijnaarde-crepi-na.jpg', alt: 'Na: gevelisolatie met lichte crepi' },
+  link: { label: 'Bekijk het project', href: '/realisaties/gevelisolatie-crepi-zwijnaarde' },
 };

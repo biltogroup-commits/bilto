@@ -1,8 +1,8 @@
 ---
-title: "Crepi op je gevel: keuze, vergunning en onderhoud"
-description: "Welke gevelpleister bij je gevel past, wanneer crepi of gevelisolatie een vergunning vraagt, wat aanvaardbaar is bij oplevering en hoe je crepi onderhoudt."
+title: "Crepi op je gevel: keuze, vergunning, herstellen en verven"
+description: "Welke gevelpleister bij je gevel past, wanneer crepi of gevelisolatie een vergunning vraagt, en hoe je crepi reinigt, herstelt en schildert."
 gepubliceerd: 2026-12-19
-gecontroleerd: 2026-12-19
+gecontroleerd: 2026-12-28
 diensten: [gevelwerken, renovatie]
 bronnen:
   - titel: "Buildwise Magazine (juni 2026) — Buitenbepleistering: bescherm de gevel tegen regen én laat de muur drogen"
@@ -13,6 +13,10 @@ bronnen:
     url: "https://www.buildwise.be/media/p5rjfzyb/bw-checklist-4-buitenbepleistering-na-werken-nl.pdf"
   - titel: "Buildwise — Checklist: onderhoud van een bepleisterde ETICS-gevel"
     url: "https://www.buildwise.be/media/10uhqxkl/bw-checklist-5-onderhoud-buitengevel-werken-nl.pdf"
+  - titel: "Buildwise — Onderhoudsgids voor duurzame gebouwen (2023), § 4.4 Gevelbepleisteringen"
+    url: "https://www.buildwise.be/umbraco/surface/publicationitem/DownloadFile?file=31400%2Fnl%2Funprotected%2FIP_39_NL.pdf"
+  - titel: "Buildwise (WTCB-Contact 2021/6) — Reiniging van een biologisch vervuild ETICS-gevelpleister"
+    url: "https://www.buildwise.be/media/0vfhvcfk/contact-78-6-21-nl.pdf"
   - titel: "Vlaanderen.be — Omgevingsvergunning: een woning renoveren"
     url: "https://www.vlaanderen.be/omgevingsvergunning/stedenbouwkundige-handelingen/renoveren"
 ---
@@ -83,12 +87,39 @@ Tenzij het contract iets anders zegt, geldt de normale tolerantie. Voor crepi op
 
 ## Onderhoud van crepi
 
-Voor crepi op buitenisolatie raadt Buildwise ongeveer **één inspectie per jaar** aan. Hoe vaak precies hangt af van de afwerking van de details, de omgeving en hoe sterk de gevel aan vocht blootstaat.
+Voor crepi op buitenisolatie raadt Buildwise ongeveer **één inspectie per jaar** aan. Hoe vaak precies hangt af van de afwerking van de details, de omgeving en hoe sterk de gevel aan vocht blootstaat. Kijk naar groene of donkere aanslag, scheuren breder dan 0,2 mm, blazen, losse stukken en de voegen rond ramen en andere aansluitingen.
 
-- **Reinigen:** droog afborstelen, of reinigen met water onder beperkte druk, met een detergent of met bleekwater.
-- **Behandelen:** waar nodig een waterwerende behandeling of een behandeling tegen mos en algen, of de gevel opnieuw schilderen of afwerken.
-- **Herstellen:** scheuren breder dan 0,2 mm, blazen, losgekomen stukken en andere schade laat je zo snel mogelijk herstellen.
-- **Voegen:** kijk na of de voegen rond ramen en andere aansluitingen nog dicht zijn.
+## Crepi reinigen: groene aanslag en donkere vlekken
+
+Welke aanpak werkt, zie je volgens Buildwise aan de kleur van de aanslag. Dit advies gaat over crepi op buitenisolatie:
+
+- **Groene aanslag of een beginnende vervuiling:** een reinigingsproduct alleen kan volstaan, bij voorkeur op basis van enzymen. Het effect zie je pas na enkele dagen en neemt in de weken daarna nog toe.
+- **Donkere aanslag:** meestal eerst reinigen met water onder druk en daarna een product. Om die druk veilig te houden, geeft Buildwise vaste grenzen: 50 tot 60 bar, koud water, minstens 30 cm afstand en een vlakke straal van minstens 40 graden.
+- **Bleekwater** is het laatste redmiddel, en alleen plaatselijk. Het kan een licht kleurverschil geven en blijvende vlekken op andere materialen in de gevel.
+
+Wacht niet te lang: sommige vervuiling is na verloop van tijd bijna niet meer weg te krijgen. Zolang de oorzaak blijft, komt de aanslag terug.
+
+## Crepi herstellen: scheuren en losse stukken
+
+Zoek eerst de oorzaak. Zit er een lek achter en herstel je alleen het oppervlak, dan komt de schade terug. Daarna hangt de herstelling af van de schade:
+
+- **Fijne scheurtjes tot 0,2 mm** horen bij crepi op buitenisolatie en zijn geen schade. Op metselwerk kan je fijne scheurtjes die niet meer bewegen opvullen met een minerale verf of een dunne pleisterlaag.
+- **Bredere scheuren op metselwerk:** de vakman klopt de zone tot minstens 10 cm rond de scheur af. Klinkt ze hol, dan wordt ze uitgekapt. Klinkt ze vol, dan wordt de scheur enkele millimeters geopend en opgevuld.
+- **Een scheur die doorloopt tot in de muur** vraagt een voeg op die plaats. Alleen dichtsmeren volstaat niet.
+- **Losse of beschadigde stukken** laat je zo snel mogelijk herstellen, ook bij de aansluitingen met ramen en dorpels.
+
+Een plaatselijke herstelling blijft meestal zichtbaar, omdat de rest van de gevel al verouderd is. Voor één egaal uitzicht is vaak een dampdoorlatende verflaag of een nieuwe pleisterlaag over de hele gevel nodig.
+
+## Crepi schilderen of een nieuwe laag?
+
+Schilderen mag zonder vergunning. Let wel op deze punten:
+
+- **De verf moet waterdamp doorlaten.** Anders blijft het vocht in de muur zitten.
+- **Eerst herstellen en reinigen, dan pas verven.** Scheuren, losse stukken en aanslag verdwijnen niet onder verf.
+- **De nieuwe laag moet passen bij de bestaande.** Een vroegere waterwerende behandeling of vuil kan de hechting verminderen.
+- **Een extra pleisterlaag** op cementgebonden pleister kan alleen als de oude laag stevig genoeg is en goed vasthangt.
+
+Vraag in de offerte een aparte lijn voor reinigen, herstellen en schilderen. Zo kan je offertes beter vergelijken.
 
 ## Kort: veelgestelde vragen
 
@@ -102,7 +133,15 @@ Fijne scheurtjes tot 0,2 mm zijn aanvaardbaar. Bredere scheuren laat je snel her
 
 ### Hoe reinig ik crepi?
 
-Droog afborstelen, of reinigen met water onder beperkte druk, met een detergent of met bleekwater. Tegen mos en algen bestaat een aparte behandeling.
+Bij groene aanslag volstaat vaak een reinigingsproduct. Donkere aanslag vraagt meestal eerst water onder beperkte druk en daarna een product. Bleekwater is het laatste redmiddel.
+
+### Mag ik crepi reinigen met een hogedrukreiniger?
+
+Alleen met beperkte druk. Voor crepi op buitenisolatie noemt Buildwise 50 tot 60 bar, koud water en minstens 30 cm afstand. Dichterbij of harder kan de pleister beschadigen.
+
+### Kan je crepi schilderen?
+
+Ja, met een verf die waterdamp doorlaat en past bij de bestaande laag. Herstel eerst scheuren en losse stukken en reinig de gevel. Een vergunning is niet nodig.
 
 ### Welke crepi is de beste?
 
@@ -110,4 +149,4 @@ Dat hangt af van je gevel. Een gevel zonder dakoversteek of balkon vangt veel sl
 
 ## Je gevel laten bepleisteren
 
-Bilto werkt gevels af met crepi, ook samen met gevelisolatie. [Vraag een gratis offerte](/#contact) en stuur gerust een foto van je huidige gevel mee.
+Bilto werkt gevels af met crepi, ook samen met gevelisolatie. Hoe dat stap voor stap gaat, zie je bij ons project [gevelisolatie met crepi in Zwijnaarde](/realisaties/gevelisolatie-crepi-zwijnaarde). [Vraag een gratis offerte](/#contact) en mail gerust een foto van je huidige gevel naar [info@bilto.be](mailto:info@bilto.be).

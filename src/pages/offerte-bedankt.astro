@@ -1,5 +1,5 @@
 ---
-// On-demand: leest ?naam= en ?status= uit de query na de POST naar /api/offerte.
+// On-demand: leest ?status= uit de query na de POST naar /api/offerte.
 // Werkt zonder JS — dit is een echte server-gerenderde pagina.
 // Alleen met status=verstuurd beloven we een terugbelactie; zonder die
 // status (formulier nog niet gekoppeld, verzending mislukt, honeypot) is de
@@ -11,7 +11,6 @@ import Container from '../components/Container.astro';
 import Icon from '../components/Icon.astro';
 import { company } from '../data/company';
 
-const naam = Astro.url.searchParams.get('naam')?.trim();
 const verstuurd = Astro.url.searchParams.get('status') === 'verstuurd';
 
 const contactButton =
@@ -33,7 +32,7 @@ const contactButton =
             <Icon name="check" class="h-8 w-8" />
           </span>
           <h1 class="text-[36px] font-extrabold tracking-[-0.02em] text-white lg:text-[44px]">
-            {naam ? `Bedankt, ${naam}` : 'Bedankt voor je aanvraag'}
+            Bedankt voor je aanvraag
           </h1>
           <p class="max-w-md text-[18px] leading-relaxed text-muted-dark">
             Je aanvraag is doorgestuurd. We bellen je binnen 24 uur terug.
@@ -55,7 +54,7 @@ const contactButton =
             <Icon name="phone" class="h-8 w-8" />
           </span>
           <h1 class="text-[36px] font-extrabold tracking-[-0.02em] text-white lg:text-[44px]">
-            {naam ? `${naam}, neem even rechtstreeks contact op` : 'Neem even rechtstreeks contact op'}
+            Neem even rechtstreeks contact op
           </h1>
           <p class="max-w-md text-[18px] leading-relaxed text-muted-dark">
             Je aanvraag kon niet online verstuurd worden. Bel of mail ons, dan helpen we je meteen verder.

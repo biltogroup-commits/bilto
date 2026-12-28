@@ -12,7 +12,8 @@ image:
 
 Bij renovatie of afbraak kom je soms asbest tegen. Bilto verwijdert en
 voert dit volgens de geldende regels af, zodat de rest van het project
-veilig kan verdergaan.
+veilig kan verdergaan. We komen vanuit Lokeren ter plaatse in heel Oost- en
+West-Vlaanderen.
 
 ## Goed om te weten
 

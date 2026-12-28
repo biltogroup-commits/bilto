@@ -13,7 +13,8 @@ image:
 Kabelwerken vormen de basis van elk bouwproject: zonder een correct aangelegd
 tracé staat de rest stil. Bilto voert dit werk in eigen beheer uit, van
 nutsleidingen tot aansluitingen, zodat je niet hoeft te schakelen tussen
-verschillende onderaannemers.
+verschillende onderaannemers. De ploeg vertrekt vanuit Lokeren naar werven in
+Oost- en West-Vlaanderen.
 
 ## Goed om te weten
 

@@ -23,6 +23,8 @@ function contentSources(pathname) {
   if (pathname === '/advies') return ['src/content/artikels', 'src/pages/advies/index.astro'];
   const artikel = pathname.match(/^\/advies\/([^/]+)$/);
   if (artikel) return [`src/content/artikels/${artikel[1]}.md`, 'src/pages/advies/[slug].astro'];
+  const project = pathname.match(/^\/realisaties\/([^/]+)$/);
+  if (project) return [`src/content/projecten/${project[1]}.md`, 'src/pages/realisaties/[slug].astro'];
   const dienst = pathname.match(/^\/([^/]+)$/);
   if (dienst) return [`src/content/services/${dienst[1]}.md`, 'src/pages/[slug].astro'];
   return [];

@@ -10,6 +10,7 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import DienstenLinks from '../components/DienstenLinks.astro';
 import { company } from '../data/company';
 import ImagePlaceholder from '../components/ImagePlaceholder.astro';
+import ResponsiveImg from '../components/ResponsiveImg.astro';
 import Icon from '../components/Icon.astro';
 import { getArtikels } from '../lib/content';
 
@@ -27,7 +28,12 @@ const { Content } = await render(service);
 // elke dienstpagina vanzelf links naar de uitleg die erbij hoort.
 const artikels = (await getArtikels()).filter((artikel) => artikel.data.diensten.includes(service.id));
 
-const regio = company.werkgebied;
+// Zoeknaam + thuisgemeente: in de h1 kort, in de <title> met het werkgebied.
+// De merknaam valt weg als de titel anders afgekapt wordt in Google.
+const naam = service.data.seoTitle ?? service.data.title;
+const basisTitel = `${naam} in ${company.city}, ${company.werkgebied}`;
+const paginaTitel = basisTitel.length > 57 ? basisTitel : `${basisTitel} — Bilto`;
+const projecten = (await getCollection('projecten')).filter((project) => project.data.diensten.includes(service.id));
 const site = Astro.site ?? Astro.url;
 const serviceJsonLd = {
   '@context': 'https://schema.org',
@@ -41,7 +47,7 @@ const serviceJsonLd = {
 ---
 
 <BaseLayout
-  title={`${service.data.seoTitle ?? service.data.title} in ${regio} — Bilto`}
+  title={paginaTitel}
   description={`${service.data.shortDescription} Bilto is een aannemer uit ${company.city}, actief in ${company.werkgebied}. Vraag een gratis offerte.`}
 >
   <script type="application/ld+json" set:html={JSON.stringify(serviceJsonLd)} is:inline />
@@ -53,7 +59,7 @@ const serviceJsonLd = {
           <Icon name={service.data.icon} class="h-[22px] w-[22px]" />
         </span>
         <PageTitle class="mt-5">
-          {service.data.title}
+          {naam} in {company.city}
         </PageTitle>
         <p class="mt-4 max-w-lg text-[18px] leading-relaxed text-neutral-700">
           {service.data.shortDescription}
@@ -61,6 +67,28 @@ const serviceJsonLd = {
         <div class="prose-bilto mt-6 max-w-lg text-[16px] leading-relaxed text-neutral-700">
           <Content />
         </div>
+        {
+          projecten.map((project) => (
+            <a
+              href={`/realisaties/${project.id}`}
+              class="group mt-8 block max-w-lg overflow-hidden rounded-card border border-neutral-100 bg-white transition-all duration-200 hover:-translate-y-1 hover:border-gold hover:shadow-[0_16px_32px_rgba(30,30,30,0.10)]"
+            >
+              <ResponsiveImg
+                src={project.data.foto.src}
+                alt={project.data.foto.alt}
+                sizes="(min-width: 560px) 512px, calc(100vw - 40px)"
+                class="aspect-[4/3] w-full object-cover"
+              />
+              <span class="block p-5">
+                <span class="block text-[13px] font-semibold uppercase tracking-[0.12em] text-neutral-500">Uitgevoerd project</span>
+                <span class="mt-1 flex items-start gap-2 text-[17px] font-bold leading-snug text-heading">
+                  {project.data.title}
+                  <Icon name="arrow-right" class="mt-1 h-4 w-4 shrink-0 transition-transform duration-200 group-hover:translate-x-1" />
+                </span>
+              </span>
+            </a>
+          ))
+        }
         <a
           href="/#contact"
           class="mt-8 inline-block rounded-card bg-gold px-[26px] py-[17px] text-[15px] font-bold text-ink transition-all duration-200 hover:-translate-y-0.5 hover:bg-gold-hover hover:shadow-[0_14px_32px_var(--color-gold-glow)] active:translate-y-0"

@@ -1,5 +1,6 @@
 ---
 title: Gevelwerken (crepi)
+seoTitle: Gevelwerken en crepi
 shortDescription: Gevelisolatie en crepi-afwerking die je huis warmer en strakker maakt.
 icon: wall
 order: 4
@@ -12,7 +13,8 @@ image:
 
 Een geïsoleerde gevel met een strakke crepi-afwerking doet meer dan goed
 ogen: het houdt je woning warmer en droger. Bilto voert beide stappen na
-elkaar uit, van isolatie tot de finale afwerklaag.
+elkaar uit, van isolatie tot de finale afwerklaag. Onze thuisbasis is Lokeren;
+gevelwerken doen we in heel Oost- en West-Vlaanderen.
 
 ## Goed om te weten
 

@@ -1,5 +1,6 @@
 ---
 title: Dakwerken & dakreiniging
+seoTitle: Dakwerken en dakreiniging
 shortDescription: Nieuwe bedekking, isolatie, herstelling en reiniging van je dak.
 icon: roof
 order: 3
@@ -11,7 +12,8 @@ image:
 
 Een dak beschermt de rest van de woning, en dat begint bij vakwerk. Bilto
 plaatst nieuwe dakbedekking en isolatie, herstelt schade en reinigt
-bestaande daken, zodat vocht en lekken geen kans krijgen.
+bestaande daken, zodat vocht en lekken geen kans krijgen. We werken vanuit
+Lokeren, in heel Oost- en West-Vlaanderen.
 
 ## Goed om te weten
 
