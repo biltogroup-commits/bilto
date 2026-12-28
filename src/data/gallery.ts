@@ -17,6 +17,10 @@ interface GalleryItem {
   category: string;
   image: { label: string; ratio: '4:3'; src: string };
   href?: string;
+  // Met tekst wordt de kaart op desktop twee kolommen breed (foto links, tekst
+  // rechts). Eén brede kaart + 7 gewone vult de drie rijen; bij een negende
+  // kaart mag `tekst` weg.
+  tekst?: string;
 }
 
 export const galleryItems: GalleryItem[] = [
@@ -25,6 +29,7 @@ export const galleryItems: GalleryItem[] = [
     category: 'gevelwerken',
     image: { label: 'Woning in Zwijnaarde met nieuwe lichte crepi en donkere plint', ratio: '4:3' as const, src: '/images/realisaties/zwijnaarde-crepi-afgewerkt.jpg' },
     href: '/realisaties/gevelisolatie-crepi-zwijnaarde',
+    tekst: 'Van rode baksteen naar buitenisolatie met een lichte crepi. Bekijk elke stap in foto\'s.',
   },
   {
     title: 'Nieuwe dakpannen',
