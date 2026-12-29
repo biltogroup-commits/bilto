@@ -97,7 +97,7 @@ Ga je renoveren, dan is dat het goede moment om asbest mee te verwijderen. Een s
 ## Welke steun bestaat er?
 
 - **Ophaling aan huis:** via je gemeente of afvalintercommunale laat je asbestcement ophalen met zakken (30 of 40 euro) of een container (170 euro). Op de website van OVAM vind je met je postcode welk project bij jou loopt.
-- **Mijn VerbouwPremie:** isoleer je tegelijk het dak, dan krijg je 8 euro per m² extra voor de asbestverwijdering door een aannemer. Sinds 1 maart 2026 kan dat alleen nog voor eigenaar-bewoners in inkomenscategorie 3 en 4 en voor verhuurders via een woonmaatschappij. Meer uitleg in [Premie voor dak- en gevelisolatie](/advies/premie-dak-gevelisolatie).
+- **Mijn VerbouwPremie:** isoleer je tegelijk het dak, dan krijg je 8 euro per m² extra voor de asbestverwijdering door een aannemer. Sinds 1 maart 2026 kan dat alleen nog voor eigenaar-bewoners in inkomenscategorie 3 en 4 en voor verhuurders via een woonmaatschappij. In de loop van 2027 komen ook private verhuurders onder voorwaarden in aanmerking. Meer uitleg in [Premie voor dak- en gevelisolatie](/advies/premie-dak-gevelisolatie).
 - **Premie van Fluvius voor niet-verwarmde gebouwen:** voor een asbestdak op een losstaand, niet-verwarmd gebouw zoals een garage, schuur of stal, als je daarna zonnepanelen legt op minstens 10% van de verwijderde dakoppervlakte. Je kan de premie aanvragen tot 31 december 2029. Volgens OVAM moet een aannemer met een opleidingsattest "eenvoudige handelingen" het asbest verwijderen.
 
 ## Kort: veelgestelde vragen

@@ -29,10 +29,12 @@ const { Content } = await render(service);
 const artikels = (await getArtikels()).filter((artikel) => artikel.data.diensten.includes(service.id));
 
 // Zoeknaam + thuisgemeente: in de h1 kort, in de <title> met het werkgebied.
-// De merknaam valt weg als de titel anders afgekapt wordt in Google.
+// Google kapt af rond 60 tekens: dan valt eerst de merknaam weg, daarna het
+// werkgebied (dat staat ook in de description en de tekst).
 const naam = service.data.seoTitle ?? service.data.title;
 const basisTitel = `${naam} in ${company.city}, ${company.werkgebied}`;
-const paginaTitel = basisTitel.length > 57 ? basisTitel : `${basisTitel} — Bilto`;
+const paginaTitel =
+  [`${basisTitel} — Bilto`, basisTitel].find((titel) => titel.length <= 60) ?? `${naam} in ${company.city} — Bilto`;
 const projecten = (await getCollection('projecten')).filter((project) => project.data.diensten.includes(service.id));
 const site = Astro.site ?? Astro.url;
 const serviceJsonLd = {
