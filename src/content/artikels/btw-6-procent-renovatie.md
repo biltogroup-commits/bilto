@@ -71,4 +71,4 @@ Daarvoor bestaat sinds 1 juli 2025 een aparte regeling met strengere voorwaarden
 
 ## Renoveren met Bilto
 
-Bilto voert renovaties uit, van dak en gevel tot pleisterwerk, en levert en plaatst het materiaal zelf. [Vraag een gratis offerte](/#contact) en vermeld het bouwjaar van je woning.
+Bilto voert renovaties uit, van dak en gevel tot pleisterwerk, en levert en plaatst het materiaal zelf. [Vraag een gratis offerte](/renovatie#offerte) en vermeld het bouwjaar van je woning.

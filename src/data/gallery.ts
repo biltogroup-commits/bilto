@@ -17,6 +17,7 @@ interface GalleryItem {
   category: string;
   image: { label: string; ratio: '4:3'; src: string };
   href?: string;
+  illustratie?: boolean;
   // Met tekst wordt de kaart op desktop twee kolommen breed (foto links, tekst
   // rechts). Eén brede kaart + 7 gewone vult de drie rijen; bij een negende
   // kaart mag `tekst` weg.
@@ -63,6 +64,7 @@ export const galleryItems: GalleryItem[] = [
   },
   {
     title: 'Pleisterwerk binnenafwerking',
+    illustratie: true,
     category: 'pleisterwerken',
     image: { label: 'Pleisterwerk binnenafwerking', ratio: '4:3' as const, src: '/images/realisaties/pleisterwerk-aalst.jpg' },
   },
@@ -72,7 +74,7 @@ export const galleryItems: GalleryItem[] = [
 // illustratie (hetzelfde pand, gelijk uitgelijnd op het dak na); vervangen
 // door voor/na-foto's van één werf zodra die er zijn.
 export const beforeAfter = {
-  title: 'Voor & na — vervanging van de dakbedekking',
+  title: 'Voor & na — illustratie van een dakrenovatie',
   hint: 'Sleep de lijn om te vergelijken',
   before: { label: 'VOOR', src: '/images/realisaties/dakrenovatie-voor.jpg' },
   after: { label: 'NA', src: '/images/realisaties/dakrenovatie-na.jpg' },

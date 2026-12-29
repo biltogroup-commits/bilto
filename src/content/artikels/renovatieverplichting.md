@@ -48,4 +48,4 @@ Is er 6 jaar na de aankoop geen nieuw EPC, of haalt het niet de vereiste waarde,
 
 ## Renoveren tot label D
 
-Bilto isoleert daken en gevels en voert volledige renovaties uit. [Vraag een gratis offerte](/#contact) en stuur je EPC mee, dan zien we meteen waar je woning staat.
+Bilto isoleert daken en gevels en voert volledige renovaties uit. [Vraag een gratis offerte](/renovatie#offerte) en vermeld je huidige EPC-label als je dat kent. We bespreken telefonisch welke documenten nodig zijn.

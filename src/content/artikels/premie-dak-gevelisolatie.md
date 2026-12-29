@@ -117,4 +117,4 @@ Je vraagt de premie aan via Mijn VerbouwLoket. Op vlaanderen.be staat voor 2026 
 
 ## Dak of gevel laten isoleren
 
-Bilto plaatst dakisolatie, nieuwe dakbedekking en gevelisolatie met crepi-afwerking, en verwijdert asbest. [Vraag een gratis offerte](/#contact). Vermeld er gerust bij of je een premie wil aanvragen.
+Vraag een offerte voor [je dak](/dakwerken#offerte) of [je gevel](/gevelwerken#offerte). Vermeld er gerust bij of je een premie wil aanvragen.

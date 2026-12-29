@@ -11,7 +11,8 @@ import Container from '../components/Container.astro';
 import Icon from '../components/Icon.astro';
 import { company } from '../data/company';
 
-const verstuurd = Astro.url.searchParams.get('status') === 'verstuurd';
+const status = Astro.url.searchParams.get('status');
+const verstuurd = status === 'verstuurd';
 
 const contactButton =
   'inline-flex items-center gap-2 rounded-card px-[26px] py-[17px] text-[15px] font-bold transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0';
@@ -42,7 +43,7 @@ const contactButton =
             <a href={company.phoneHref} class="whitespace-nowrap font-semibold text-gold">{company.phone}</a>.
           </p>
           <a
-            href="/#contact"
+            href="/#offerte"
             class="mt-4 rounded-card border-[1.5px] border-white px-[26px] py-[17px] text-[15px] font-bold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-white hover:text-ink active:translate-y-0"
           >
             Nieuwe aanvraag
@@ -54,10 +55,12 @@ const contactButton =
             <Icon name="phone" class="h-8 w-8" />
           </span>
           <h1 class="text-[36px] font-extrabold tracking-[-0.02em] text-white lg:text-[44px]">
-            Neem even rechtstreeks contact op
+            {status === 'ongeldig' ? 'Controleer je naam en telefoonnummer' : 'Neem even rechtstreeks contact op'}
           </h1>
           <p class="max-w-md text-[18px] leading-relaxed text-muted-dark">
-            Je aanvraag kon niet online verstuurd worden. Bel of mail ons, dan helpen we je meteen verder.
+            {status === 'ongeldig'
+              ? 'Je aanvraag is niet verstuurd. Ga terug en vul je naam en een telefoonnummer van 7 tot 17 cijfers in. Je kunt ons ook bellen of mailen.'
+              : 'Je aanvraag kon niet online verstuurd worden. Bel of mail ons, dan helpen we je meteen verder.'}
           </p>
           <div class="mt-2 flex flex-wrap justify-center gap-4">
             <a href={company.phoneHref} class={`${contactButton} bg-gold text-ink hover:bg-gold-hover`}>

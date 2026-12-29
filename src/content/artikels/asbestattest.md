@@ -1,6 +1,6 @@
 ---
 title: "Asbestattest in Vlaanderen: wanneer verplicht en wat daarna?"
-description: "Verplicht bij verkoop sinds 2022, tegen 2032 voor elk gebouw van vóór 2001. Wat het kost (gemiddeld 500 à 550 euro voor een woning), aanvragen en geldigheid."
+description: "Verplicht bij verkoop sinds 2022, tegen 2032 voor elk gebouw van vóór 2001. Prijs in 2023 (gemiddeld 500 à 550 euro voor een woning), aanvraag en geldigheid."
 gepubliceerd: 2026-11-06
 gecontroleerd: 2026-12-19
 diensten: [asbestverwijdering, dakwerken, renovatie]
@@ -138,6 +138,6 @@ Het standaard attest onderzoekt alleen wat zichtbaar is. OVAM raadt daarom vóó
 
 Voor een woning is dat niet verplicht, voor publieke gebouwen wel. Het attest zegt per materiaal welke actie nodig is.
 
-## Asbest laten verwijderen
+## Renoveren na de asbestverwijdering
 
-Staat er in je asbestattest "verwijderen", of wil je een asbestcementen dak vervangen? Bilto verwijdert asbest en plaatst daarna een nieuw dak. [Vraag een gratis offerte](/#contact) en stuur je asbestattest mee, dan weten we meteen waar het over gaat.
+Wil je na de asbestverwijdering je dak of gevel renoveren? Laat eerst een deskundige bepalen welke aanpak nodig is en wie de werken mag uitvoeren. [Bespreek de renovatie met Bilto](/renovatie#offerte). We bellen je terug en spreken af welke informatie uit het attest nodig is.

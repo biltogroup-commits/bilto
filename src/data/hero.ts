@@ -5,7 +5,7 @@ export const hero = {
   headingLine2: 'Bilto bouwt betrouwbaar.',
   subhead:
     'Sterke verbindingen, solide constructies — jouw partner in bouw, renovatie en kabelwerken in Oost- en West-Vlaanderen.',
-  primaryCta: { label: 'Gratis offerte', href: '#contact' },
+  primaryCta: { label: 'Gratis offerte', href: '#offerte' },
   secondaryCta: { label: 'Bekijk realisaties', href: '#realisaties' },
   // Drone-opnames van een nieuwbouw-woning (horizontaal voor desktop,
   // verticaal voor mobiel). Posters = eerste frame van elke clip, zodat er

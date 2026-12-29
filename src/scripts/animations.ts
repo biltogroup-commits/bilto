@@ -29,7 +29,7 @@ const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)
 // (zie global.css) doet de rest — de stagger komt uit :nth-child, niet uit
 // JS. Geen losse animatie-engine meer nodig voor iets dat CSS al kan.
 function initReveal() {
-  if (prefersReducedMotion) return;
+  if (prefersReducedMotion || !('IntersectionObserver' in window)) return;
 
   const observer = new IntersectionObserver(
     (entries) => {
@@ -45,7 +45,7 @@ function initReveal() {
         el.addEventListener(
           'transitionend',
           () => {
-            el.classList.remove('is-revealed');
+            el.classList.remove('is-revealed', 'reveal-pending');
             el.removeAttribute('data-reveal');
           },
           { once: true },
@@ -59,7 +59,12 @@ function initReveal() {
     { threshold: 0, rootMargin: '0px 0px 25% 0px' },
   );
 
-  document.querySelectorAll<HTMLElement>('[data-reveal]').forEach((el) => observer.observe(el));
+  // Verberg alleen wat nog onder het scherm ligt. Bij een ontbrekende
+  // module of een fout tijdens het starten blijft alle inhoud leesbaar.
+  const items = Array.from(document.querySelectorAll<HTMLElement>('[data-reveal]'));
+  const pending = items.filter((el) => el.getBoundingClientRect().top > window.innerHeight);
+  pending.forEach((el) => observer.observe(el));
+  pending.forEach((el) => el.classList.add('reveal-pending'));
 }
 
 function initCounters() {
@@ -205,15 +210,10 @@ function initHeaderScroll() {
 
   update();
   window.addEventListener('scroll', update, { passive: true });
+  header.classList.add('header-ready');
 }
 
-// Filterknoppen boven de Realisaties-grid. Geen aparte animatie-engine
-// nodig: een klasse aan/uit + de CSS-transition in global.css
-// ([data-gallery-grid] > *) doet het overgangseffect. Na de transition
-// zetten we verborgen items pas op display:none, anders laat de grid een
-// lege plek staan zolang het item nog zichtbaar aan het wegfaden is —
-// en bij het terugzetten halen we display:none er eerst af en wachten we
-// een frame, anders is er niets om vanaf te animeren.
+// Verberg meteen, ook als een kaart nog geen transitionend kreeg.
 function initGalleryFilter() {
   const grid = document.querySelector<HTMLElement>('[data-gallery-grid]');
   const buttons = document.querySelectorAll<HTMLButtonElement>('[data-filter]');
@@ -223,32 +223,17 @@ function initGalleryFilter() {
 
   const items = Array.from(grid.querySelectorAll<HTMLElement>('[data-category]'));
   const total = items.length;
-
-  function setItemVisible(item: HTMLElement, visible: boolean) {
-    if (visible) {
-      item.style.display = '';
-      requestAnimationFrame(() => item.classList.remove('gallery-item-hidden'));
-    } else {
-      item.classList.add('gallery-item-hidden');
-      item.addEventListener(
-        'transitionend',
-        () => {
-          if (item.classList.contains('gallery-item-hidden')) item.style.display = 'none';
-        },
-        { once: true },
-      );
-    }
-  }
+  document.querySelector('[data-filters]')?.removeAttribute('hidden');
 
   function applyFilter(value: string) {
     let visible = 0;
     items.forEach((item) => {
       const matches = value === 'alles' || item.dataset.category === value;
       if (matches) visible += 1;
-      setItemVisible(item, matches);
+      item.hidden = !matches;
     });
 
-    if (countEl) countEl.textContent = `${visible} van ${total} projecten`;
+    if (countEl) countEl.textContent = `${visible} van ${total} beelden`;
     if (emptyEl) emptyEl.classList.toggle('hidden', visible !== 0);
   }
 
@@ -326,13 +311,13 @@ declare global {
 
 if (!window.__biltoAnimationsInit) {
   window.__biltoAnimationsInit = true;
+  initHeaderScroll();
+  initGalleryFilter();
   initReveal();
   initCounters();
   initParallax();
   initWerkwijzeLine();
   initBeforeAfter();
-  initHeaderScroll();
-  initGalleryFilter();
   initHeroVideo();
   initPlayInView();
 }

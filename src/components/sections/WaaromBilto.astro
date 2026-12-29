@@ -14,7 +14,7 @@ import { comparison } from '../../data/comparison';
     </div>
 
     <div class="overflow-hidden rounded-card border border-neutral-100" data-reveal-group>
-      <div class="grid grid-cols-1 bg-ink nav:grid-cols-2" data-reveal>
+      <div class="hidden bg-ink nav:grid nav:grid-cols-2" data-reveal>
         <div class="flex items-center border-b border-neutral-700 px-5 py-4 nav:border-b-0 nav:border-r-2 nav:border-gold lg:px-8">
           <span class="font-heading text-[17px] font-bold text-white">{comparison.columnLeft}</span>
         </div>
@@ -40,10 +40,10 @@ import { comparison } from '../../data/comparison';
               <span class="text-[16px] font-medium text-heading lg:text-[17px]">{row.bilto}</span>
             </div>
             <div class="flex items-start gap-2.5 px-5 py-5 pt-0 nav:pt-5 lg:px-8">
-              <Icon name="x" class="mt-0.5 h-4 w-4 shrink-0 text-neutral-500 nav:hidden" />
+
               <span class="pl-[26px] text-[14px] text-neutral-500 nav:pl-0 nav:text-[17px]">
-                <span class="nav:hidden">i.p.v. </span>
-                {row.other}
+
+                {row.uitleg}
               </span>
             </div>
           </div>

@@ -23,6 +23,8 @@ bronnen:
 
 **Kort antwoord:** crepi is een buitenbepleistering: een pleisterlaag die je gevel beschermt tegen regen en tegelijk het vocht uit de muur laat ontsnappen. Beschadigd pleisterwerk vervangen of je gevel schilderen is onderhoud en vraagt geen vergunning. Gevelisolatie met crepi tot 26 cm dik mag meestal ook zonder vergunning, op enkele uitzonderingen na. Fijne scheurtjes tot 0,2 mm zijn aanvaardbaar; grotere scheuren, blazen of losse stukken laat je zo snel mogelijk herstellen.
 
+Bekijk hoe Bilto een bakstenen woning in [Zwijnaarde isoleerde en afwerkte met crepi](/realisaties/gevelisolatie-crepi-zwijnaarde). Op de foto’s zie je elke stap, van de eerste isolatieplaten tot de afgewerkte gevel.
+
 ## Wat doet een gevelpleister?
 
 Een buitenbepleistering beschermt de gevel tegen weer en wind, vooral tegen slagregen. Tegelijk moet het vocht dat in de muur zit naar buiten kunnen. Buildwise, het onderzoekscentrum van de Belgische bouwsector, wijst erop dat een te dampdichte pleister vocht in de muur opsluit. Dan kan de pleister loskomen of trekt het vocht naar binnen.
@@ -149,4 +151,4 @@ Dat hangt af van je gevel. Een gevel zonder dakoversteek of balkon vangt veel sl
 
 ## Je gevel laten bepleisteren
 
-Bilto werkt gevels af met crepi, ook samen met gevelisolatie. Hoe dat stap voor stap gaat, zie je bij ons project [gevelisolatie met crepi in Zwijnaarde](/realisaties/gevelisolatie-crepi-zwijnaarde). [Vraag een gratis offerte](/#contact) en mail gerust een foto van je huidige gevel naar [info@bilto.be](mailto:info@bilto.be).
+Meer weten over [onze gevelwerken](/gevelwerken)? [Vraag een gratis offerte voor je gevel](/gevelwerken#offerte) en vertel ons welke delen van je woning je wil aanpakken.

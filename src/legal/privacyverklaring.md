@@ -1,4 +1,4 @@
-Laatst bijgewerkt: 31 oktober 2026
+Laatst bijgewerkt: 30 december 2026
 
 Bilto BV, Mosten 7A, 9160 Lokeren, België, ondernemingsnummer / btw BE 1011.433.945 (hierna "Bilto", "wij"), hecht belang aan uw privacy. In deze verklaring leggen we uit welke persoonsgegevens we verwerken, waarom en hoe lang.
 
@@ -39,9 +39,9 @@ U kunt uw gegevens altijd inkijken, laten verbeteren of laten verwijderen, en u 
 
 ## 6. Onze website en cookies
 
-Onze website wordt gehost door Vercel Inc. Bij elk bezoek verwerkt de server technische gegevens zoals uw IP-adres, browser en de opgevraagde pagina, voor de beveiliging en de werking van de site. Wat u in het offerteformulier invult, sturen we via de e-maildienst Resend naar ons eigen e-mailadres.
+Onze website wordt gehost door Vercel Inc. Bij elk bezoek verwerkt de server technische gegevens zoals uw IP-adres, browser en de opgevraagde pagina, voor de beveiliging en de werking van de site. We sturen de gegevens die u invult samen met het adres van de pagina waarop u het formulier verstuurt (zonder zoekparameters) via Resend naar ons eigen e-mailadres. Zo weten we op welke dienst of realisatie uw vraag betrekking heeft.
 
-Onze website plaatst zelf geen cookies. Uw keuze in de cookiemelding bewaren we enkel in uw browser. De kaart van Google Maps laden we pas nadat u daarvoor toestemming geeft; vanaf dat moment kan Google cookies plaatsen. De Instagram-berichten op onze site staan op onze eigen server: bij uw bezoek wordt geen verbinding met Meta gemaakt.
+Onze website plaatst zelf geen cookies. Pas als u op “Kaart laden” klikt, maakt uw browser verbinding met Google Maps. Google ontvangt dan uw IP-adres en kan cookies plaatsen. Met de knop onder de kaart kunt u uw toestemming intrekken en de kaart sluiten. Cookies die Google al heeft geplaatst, kunt u in uw browser verwijderen. Bij een volgend paginabezoek vragen we opnieuw toestemming. De Instagram-berichten op onze site staan op onze eigen server: bij uw bezoek wordt geen verbinding met Meta gemaakt.
 
 Sommige dienstverleners (Vercel, Resend, Google, Meta) kunnen gegevens buiten de Europese Economische Ruimte verwerken, telkens met de waarborgen die de AVG voorschrijft (zoals het EU-VS-gegevensprivacykader of standaardcontractbepalingen).
 

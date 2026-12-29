@@ -1,32 +1,28 @@
-// Vergelijkingstabel in de sectie "Waarom Bilto".
+// De afspraken die we zelf met de klant maken.
 export const comparison = {
-  heading: 'Waar het verschil zit',
-  columnLeft: 'Bilto',
-  columnRight: 'Gemiddelde aannemer',
+  heading: 'Wat je van Bilto mag verwachten',
+  columnLeft: 'Onze aanpak',
+  columnRight: 'Wat betekent dat voor jou?',
   rows: [
     {
-      bilto: 'Eén aannemer voor je hele project',
-      other: 'drie losse ploegen die je zelf coördineert',
+      bilto: 'Plaatsbezoek',
+      uitleg: 'We bekijken de werf en meten op voor we een prijs voorstellen.',
     },
     {
-      bilto: 'Kabelwerken in eigen beheer',
-      other: 'kabelwerk uitbesteed aan een derde',
+      bilto: 'Duidelijke offerte',
+      uitleg: 'Je ziet welke werken inbegrepen zijn en wat elke post kost.',
     },
     {
-      bilto: 'Asbest wordt door ons verwijderd',
-      other: 'aparte firma inhuren voor asbest',
+      bilto: 'Eén planning',
+      uitleg: 'We stemmen de verschillende werken op elkaar af.',
     },
     {
-      bilto: 'Aannemer die zelf uitvoert',
-      other: 'tussenpersoon die je project doorverkoopt',
+      bilto: 'Direct contact',
+      uitleg: 'Met vragen over de werken kan je rechtstreeks bij de zaakvoerder terecht.',
     },
     {
-      bilto: 'Direct contact met de zaakvoerder',
-      other: 'een callcenter of wisselende contactpersoon',
-    },
-    {
-      bilto: 'Vaste offerteprijs per post',
-      other: 'meerwerk dat onderweg opduikt',
+      bilto: 'Samen opleveren',
+      uitleg: 'We overlopen het resultaat met jou en blijven bereikbaar voor vragen.',
     },
   ],
 } as const;

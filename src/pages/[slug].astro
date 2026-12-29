@@ -3,6 +3,7 @@
 // /pleisterwerken, /asbestverwijdering — één pagina per bestand in
 // src/content/services/. Nog een minimale invulling (titel, tekst, foto, CTA).
 import { getCollection, render } from 'astro:content';
+import OfferteCta from '../components/sections/OfferteCta.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Container from '../components/Container.astro';
 import PageTitle from '../components/PageTitle.astro';
@@ -49,10 +50,11 @@ const serviceJsonLd = {
 ---
 
 <BaseLayout
+  hasOfferte
   title={paginaTitel}
   description={`${service.data.shortDescription} Bilto is een aannemer uit ${company.city}, actief in ${company.werkgebied}. Vraag een gratis offerte.`}
 >
-  <script type="application/ld+json" set:html={JSON.stringify(serviceJsonLd)} is:inline />
+  {!service.data.informatief && <script type="application/ld+json" set:html={JSON.stringify(serviceJsonLd)} is:inline />}
   <section class="bg-white py-section lg:py-section-lg">
     <Container class="grid grid-cols-1 gap-10 nav:grid-cols-2 lg:gap-16">
       <div>
@@ -66,9 +68,6 @@ const serviceJsonLd = {
         <p class="mt-4 max-w-lg text-[18px] leading-relaxed text-neutral-700">
           {service.data.shortDescription}
         </p>
-        <div class="prose-bilto mt-6 max-w-lg text-[16px] leading-relaxed text-neutral-700">
-          <Content />
-        </div>
         {
           projecten.map((project) => (
             <a
@@ -92,11 +91,14 @@ const serviceJsonLd = {
           ))
         }
         <a
-          href="/#contact"
+          href="#offerte"
           class="mt-8 inline-block rounded-card bg-gold px-[26px] py-[17px] text-[15px] font-bold text-ink transition-all duration-200 hover:-translate-y-0.5 hover:bg-gold-hover hover:shadow-[0_14px_32px_var(--color-gold-glow)] active:translate-y-0"
         >
-          Gratis offerte
+          {service.data.informatief ? 'Offerte voor je renovatie' : 'Gratis offerte'}
         </a>
+        <div class="prose-bilto mt-6 max-w-lg text-[16px] leading-relaxed text-neutral-700">
+          <Content />
+        </div>
         {
           artikels.length > 0 && (
             <div class="mt-10 max-w-lg border-t border-neutral-100 pt-6">
@@ -129,5 +131,6 @@ const serviceJsonLd = {
       </div>
     </Container>
   </section>
+  <OfferteCta dienst={service.id} />
   <DienstenLinks eyebrow="Diensten" titel="Andere diensten van Bilto" huidig={service.id} />
 </BaseLayout>

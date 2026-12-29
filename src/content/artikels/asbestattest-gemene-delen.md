@@ -64,6 +64,6 @@ Niet alle asbest moet weg. Soms volstaat het om het veilig te beheren. Het attes
 
 Over het attest voor je eigen appartement of woning lees je meer in [Asbestattest in Vlaanderen: wanneer verplicht en wat daarna?](/advies/asbestattest).
 
-## Asbest laten verwijderen
+## Renoveren na de asbestverwijdering
 
-Staat er in het attest van de gemene delen dat een asbestcementen dak of gevelbekleding weg moet? Bilto verwijdert asbest en plaatst daarna een nieuw dak. [Vraag een gratis offerte](/#contact) en stuur het asbestattest mee, dan weten we meteen waar het over gaat.
+Plan je als vereniging van mede-eigenaars werken aan het dak of de gevel? Laat eerst een deskundige bepalen welke aanpak nodig is en wie de werken mag uitvoeren. [Bespreek de renovatie met Bilto](/renovatie#offerte). We bellen je terug en spreken af welke informatie uit het attest nodig is.

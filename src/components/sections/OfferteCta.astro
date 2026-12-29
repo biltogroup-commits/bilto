@@ -5,35 +5,39 @@ import Container from '../Container.astro';
 import Icon from '../Icon.astro';
 import { company } from '../../data/company';
 import { getServices } from '../../lib/content';
+import { limieten, telefoonPatroon } from '../../lib/offerteVelden';
 
+interface Props {
+  dienst?: string;
+}
+const { dienst } = Astro.props;
 const services = await getServices();
 
 // Gedeelde stijl van alle formuliervelden en hun labels.
 const field =
-  'rounded-card border border-neutral-700 bg-field-dark transition-[border-color,box-shadow] duration-150 hover:border-neutral-500 px-[18px] py-4 text-[16px] text-white placeholder:text-muted-dark focus:border-[1.5px] focus:border-gold focus:shadow-[0_0_0_4px_var(--color-gold-glow)] focus:outline-none';
+  'min-w-0 w-full rounded-card border border-neutral-700 bg-field-dark transition-[border-color,box-shadow] duration-150 hover:border-neutral-500 px-[18px] py-4 text-[16px] text-white placeholder:text-muted-dark focus:border-[1.5px] focus:border-gold focus:shadow-[0_0_0_4px_var(--color-gold-glow)] focus:outline-none';
 const label = 'text-[13px] font-semibold text-muted-dark';
 ---
 
-<section id="contact" class="scroll-mt-20 bg-ink py-section text-white lg:py-section-lg">
+<section id="contact" class="scroll-mt-[120px] bg-ink py-section text-white lg:py-section-lg">
   <Container>
-    <div class="grid grid-cols-1 gap-12 nav:grid-cols-2 lg:gap-20" data-reveal-group>
-      <div data-reveal class="flex flex-col gap-6">
+    <div class="grid grid-cols-1 gap-12 nav:grid-cols-2 lg:gap-20">
+      <div class="flex flex-col gap-6">
         <p class="font-heading text-[13px] font-semibold uppercase tracking-[0.14em] text-gold">Gratis offerte</p>
         <h2 class="text-[30px] font-bold leading-[1.15] tracking-[-0.02em] text-white lg:text-[44px]">
           Vertel wat je plan is.<br />Wij rekenen het uit.
         </h2>
         <p class="max-w-md text-[18px] leading-relaxed text-muted-dark">
-          Stuur je aanvraag door. We nemen contact op om alles verder te bespreken.
+          Vertel kort wat je wil laten doen en in welke gemeente. We bellen je terug en spreken af welke foto’s of documenten nodig zijn.
         </p>
         <div class="flex items-center gap-2.5 text-[17px] font-semibold text-white">
           <Icon name="clock" class="h-5 w-5 text-gold" />
           {company.responseTime}
         </div>
 
-        <div class="mt-4 flex flex-col items-start gap-3 border-t border-neutral-700 pt-6" data-reveal-group>
+        <div class="mt-4 flex flex-col items-start gap-3 border-t border-neutral-700 pt-6">
           <a
             href={company.phoneHref}
-            data-reveal
             class="group flex items-center gap-2.5 font-heading text-[20px] font-semibold text-white transition-colors hover:text-gold"
           >
             <Icon name="phone" class="h-4 w-4 text-gold group-hover:animate-[phone-ring_0.5s_ease-in-out]" />
@@ -41,7 +45,6 @@ const label = 'text-[13px] font-semibold text-muted-dark';
           </a>
           <a
             href={company.emailHref}
-            data-reveal
             class="group flex min-h-6 items-center gap-2.5 text-[15px] text-muted-dark transition-colors hover:text-gold"
           >
             <Icon
@@ -54,7 +57,6 @@ const label = 'text-[13px] font-semibold text-muted-dark';
             href={company.mapsHref}
             target="_blank"
             rel="noopener noreferrer"
-            data-reveal
             class="group flex min-h-6 items-center gap-2.5 text-[15px] text-muted-dark transition-colors hover:text-gold"
           >
             <Icon name="pin" class="h-4 w-4 text-gold group-hover:animate-[pin-bounce_0.6s_ease-out]" />
@@ -67,48 +69,61 @@ const label = 'text-[13px] font-semibold text-muted-dark';
       </div>
 
       <form
+        aria-labelledby="offerte"
         method="post"
         action="/api/offerte"
-        data-reveal
-        class="flex flex-col gap-[18px] rounded-card border border-neutral-700 bg-surface-dark p-8 lg:p-10"
+        class="flex min-w-0 flex-col gap-4 rounded-card border border-neutral-700 bg-surface-dark p-5 sm:p-8 lg:p-10"
       >
-        <div class="grid grid-cols-1 gap-[18px] nav:grid-cols-[minmax(180px,1fr)_minmax(180px,1fr)]">
-          <div class="flex flex-col gap-2">
+        <h3 id="offerte" class="scroll-mt-[120px] text-[23px] font-bold leading-tight text-white">
+          Gratis offerte aanvragen
+        </h3>
+        <input type="hidden" name="pagina" value={Astro.url.pathname} />
+        <div class="grid grid-cols-1 gap-4 xl:grid-cols-2">
+          <div class="flex min-w-0 flex-col gap-2">
             <label for="naam" class={label}>Naam *</label>
             <input
               id="naam"
               name="naam"
               type="text"
               required
+              maxlength={limieten.naam}
+              pattern=".*\S.*"
               autocomplete="name"
               class={field}
               placeholder="Je naam"
             />
           </div>
-          <div class="flex flex-col gap-2">
+          <div class="flex min-w-0 flex-col gap-2">
             <label for="telefoon" class={label}>Telefoon *</label>
             <input
               id="telefoon"
               name="telefoon"
               type="tel"
               required
+              maxlength={limieten.telefoon}
+              pattern={telefoonPatroon}
+              aria-describedby="telefoon-hulp"
+              title="Vul een telefoonnummer in met 7 tot 17 cijfers, bijvoorbeeld 0492 47 46 42."
               autocomplete="tel"
-              class={field}
+              class:list={[field, 'peer']}
               placeholder="04XX XX XX XX"
             />
+            <span id="telefoon-hulp" class="hidden text-[13px] text-white peer-user-invalid:block">
+              Vul een geldig telefoonnummer in met 7 tot 17 cijfers.
+            </span>
           </div>
         </div>
 
-        <div class="flex flex-col gap-2">
+        <div class="flex min-w-0 flex-col gap-2">
           <label for="type" class={label}>Type werk</label>
           <div class="group relative">
             <select
               id="type"
               name="type"
-              class:list={['w-full appearance-none', field]}
+              class:list={['appearance-none pr-10', field]}
             >
               <option value="">Kies een dienst</option>
-              {services.map((service) => <option value={service.id}>{service.data.title}</option>)}
+              {services.map((service) => <option value={service.id} selected={service.id === dienst}>{service.data.title}</option>)}
             </select>
             <Icon
               name="chevron-down"
@@ -117,14 +132,15 @@ const label = 'text-[13px] font-semibold text-muted-dark';
           </div>
         </div>
 
-        <div class="flex flex-col gap-2">
+        <div class="flex min-w-0 flex-col gap-2">
           <label for="bericht" class={label}>Bericht</label>
           <textarea
             id="bericht"
             name="bericht"
-            rows="4"
-            class:list={['min-h-[120px] resize-y', field]}
-            placeholder="Vertel kort over je project"
+            maxlength={limieten.bericht}
+            rows="3"
+            class:list={['min-h-[96px] resize-y', field]}
+            placeholder="Welke werken en in welke gemeente?"
           ></textarea>
         </div>
 
@@ -141,7 +157,8 @@ const label = 'text-[13px] font-semibold text-muted-dark';
           <Icon name="arrow-right" class="h-5 w-5 transition-transform duration-200 ease-out group-hover:translate-x-1" />
         </button>
         <p class="text-[13px] text-muted-dark">
-          Je gegevens worden enkel gebruikt om je aanvraag te beantwoorden.
+          We gebruiken je gegevens om je aanvraag te beantwoorden.{' '}
+          <a class="underline underline-offset-2 hover:text-white" href="/privacy">Privacyverklaring</a>
         </p>
       </form>
     </div>

@@ -203,10 +203,7 @@
 }
 
 /* ===== Scroll-animaties (iteratie 2) =====
-   ".js-anim" wordt synchroon in <head> gezet (zie BaseLayout) vóór de eerste
-   render. Zonder die klasse — JS uitgeschakeld/gefaald — blijft alles
-   gewoon meteen zichtbaar; er is dus geen no-JS-verminking mogelijk.
-
+   De observer markeert enkel elementen buiten beeld als reveal-pending.
    De animatie zelf is een gewone CSS-transition, geen JS/WAAPI: animations.ts
    zet enkel de klasse ".is-revealed" zodra een element de viewport nadert.
    De stagger tussen kaarten/items in een [data-reveal-group] komt uit
@@ -214,7 +211,7 @@
    het script data-reveal + de klasse weer, zodat dit element weer volledig
    aan Tailwind's eigen "transition-all duration-200" (bv. de kaart-hover)
    wordt overgelaten. */
-.js-anim [data-reveal] {
+.reveal-pending {
   opacity: 0;
   transform: translateY(24px);
   transition-property: opacity, transform;
@@ -223,16 +220,16 @@
   transition-delay: 0ms;
 }
 
-.js-anim [data-reveal-group] > [data-reveal]:nth-child(2) { transition-delay: 80ms; }
-.js-anim [data-reveal-group] > [data-reveal]:nth-child(3) { transition-delay: 160ms; }
-.js-anim [data-reveal-group] > [data-reveal]:nth-child(4) { transition-delay: 240ms; }
-.js-anim [data-reveal-group] > [data-reveal]:nth-child(5) { transition-delay: 320ms; }
-.js-anim [data-reveal-group] > [data-reveal]:nth-child(6) { transition-delay: 400ms; }
-.js-anim [data-reveal-group] > [data-reveal]:nth-child(7) { transition-delay: 480ms; }
-.js-anim [data-reveal-group] > [data-reveal]:nth-child(8) { transition-delay: 560ms; }
-.js-anim [data-reveal-group] > [data-reveal]:nth-child(9) { transition-delay: 640ms; }
+[data-reveal-group] > .reveal-pending:nth-child(2) { transition-delay: 80ms; }
+[data-reveal-group] > .reveal-pending:nth-child(3) { transition-delay: 160ms; }
+[data-reveal-group] > .reveal-pending:nth-child(4) { transition-delay: 240ms; }
+[data-reveal-group] > .reveal-pending:nth-child(5) { transition-delay: 320ms; }
+[data-reveal-group] > .reveal-pending:nth-child(6) { transition-delay: 400ms; }
+[data-reveal-group] > .reveal-pending:nth-child(7) { transition-delay: 480ms; }
+[data-reveal-group] > .reveal-pending:nth-child(8) { transition-delay: 560ms; }
+[data-reveal-group] > .reveal-pending:nth-child(9) { transition-delay: 640ms; }
 
-.js-anim [data-reveal].is-revealed {
+.reveal-pending.is-revealed {
   opacity: 1;
   transform: none;
 }
@@ -241,7 +238,7 @@
    scroll-gekoppelde lijn-animatie. De JS-kant checkt dit ook en slaat
    observers/scroll-koppelingen dan over, maar deze CSS is het vangnet. */
 @media (prefers-reduced-motion: reduce) {
-  .js-anim [data-reveal] {
+  .reveal-pending {
     opacity: 1;
     transform: none;
   }
@@ -280,67 +277,66 @@
    bewust buiten @layer, zodat hij de gelaagde Tailwind-utilities op
    <header> (bg-ink, border, shadow) en de h-[96px] op .header-bar altijd
    wint — zie de cascade-notitie bovenaan dit bestand.
-   Zonder JS (geen .js-anim) blijft de header gewoon de veilige, altijd
+   Zonder JS (geen .header-ready) blijft de header gewoon de veilige, altijd
    leesbare solide balk uit de markup: de transparantie hangt hier bewust
    af van JS die ook echt draait, niet enkel van de "transparent"-prop. */
-.js-anim header[data-header-transparent] {
+header.header-ready[data-header-transparent] {
   transition: background-color 300ms ease, border-color 300ms ease, box-shadow 300ms ease;
   background-color: transparent;
   border-color: transparent;
   box-shadow: none;
 }
-.js-anim header[data-header-transparent] .header-bar {
+header.header-ready[data-header-transparent] .header-bar {
   transition: height 300ms ease;
 }
-.js-anim header[data-header-transparent].header-scrolled {
+header.header-ready[data-header-transparent].header-scrolled {
   background-color: var(--color-ink);
   border-color: rgb(255 255 255 / 0.1);
   box-shadow: 0 1px 0 rgba(255, 255, 255, 0.06);
 }
-.js-anim header[data-header-transparent].header-scrolled .header-bar {
+header.header-ready[data-header-transparent].header-scrolled .header-bar {
   height: 72px;
 }
 
-/* ===== Volledig-scherm mobiel menu — scroll-lock op de achtergrond =====
-   Puur CSS via :has(), geen JS nodig: zodra de verborgen checkbox
-   (#mobile-nav-toggle) aan staat, mag de pagina erachter niet meescrollen
-   terwijl het witte paneel (100dvh, z-50) eroverheen ligt. */
-body:has(#mobile-nav-toggle:checked) {
-  overflow: hidden;
+/* Bij verminderde beweging mag ook de sluitknop geen overgang van
+   visibility erven. Zelfs 0.01ms uit de basisstijl verhindert focus(). */
+@media (prefers-reduced-motion: reduce) {
+  #mobile-menu-panel,
+  #mobile-menu-panel * {
+    transition-property: none !important;
+  }
 }
 
-/* ===== Volledig-scherm mobiel menu — gestaggerde link-intro =====
-   Zelfde checkbox-toggle als hierboven, nu gebruikt om elke navigatielink
-   een eigen vertraagde fade+schuif te geven zodra het paneel opent — puur
-   CSS, geen JS. De links staan zelf in de normale flow (het paneel regelt
-   zichtbaarheid), dus dit is enkel een opacity/transform-overgang op de
-   links zelf, niet op het paneel. */
+/* Mobiel menu: ankers werken ook bij uitgeschakelde of geblokkeerde JS. */
+@media (width < 900px) {
+  body:has(#mobile-menu-panel:is(:target, [data-open])) {
+    overflow: hidden;
+  }
+  #mobile-menu-panel:is(:target, [data-open]) {
+    /* De sluitknop moet meteen focus kunnen krijgen. */
+    transition-property: opacity;
+    visibility: visible;
+    opacity: 1;
+  }
+}
+
 #mobile-menu-panel nav a {
   opacity: 0;
   transform: translateY(10px);
   transition: opacity 320ms ease, transform 320ms ease;
 }
-#mobile-nav-toggle:checked ~ #mobile-menu-panel nav a {
+#mobile-menu-panel:is(:target, [data-open]) nav a {
   opacity: 1;
   transform: none;
 }
-#mobile-nav-toggle:checked ~ #mobile-menu-panel nav a:nth-child(2) { transition-delay: 40ms; }
-#mobile-nav-toggle:checked ~ #mobile-menu-panel nav a:nth-child(3) { transition-delay: 80ms; }
-#mobile-nav-toggle:checked ~ #mobile-menu-panel nav a:nth-child(4) { transition-delay: 120ms; }
-#mobile-nav-toggle:checked ~ #mobile-menu-panel nav a:nth-child(5) { transition-delay: 160ms; }
+#mobile-menu-panel:is(:target, [data-open]) nav a:nth-child(2) { transition-delay: 40ms; }
+#mobile-menu-panel:is(:target, [data-open]) nav a:nth-child(3) { transition-delay: 80ms; }
+#mobile-menu-panel:is(:target, [data-open]) nav a:nth-child(4) { transition-delay: 120ms; }
+#mobile-menu-panel:is(:target, [data-open]) nav a:nth-child(5) { transition-delay: 160ms; }
 
-/* ===== Realisaties — filterbare galerij =====
-   initGalleryFilter() (animations.ts) toont/verbergt items op categorie.
-   De overgang is een gewone CSS-transition; na afloop zet het script
-   display:none op verborgen items zodat de grid niet met lege plekken
-   blijft zitten (zie transitionend-afhandeling daar). */
-[data-gallery-grid] > * {
-  transition: opacity 250ms ease, transform 250ms ease;
-}
-.gallery-item-hidden {
-  opacity: 0;
-  transform: scale(0.96);
-  pointer-events: none;
+/* Een verborgen kaart mag ook op desktop geen plaats in de grid innemen. */
+[data-gallery-grid] > [hidden], [data-filters][hidden] {
+  display: none;
 }
 
 /* ===== Diensten-kaarten — afgesneden hoek =====

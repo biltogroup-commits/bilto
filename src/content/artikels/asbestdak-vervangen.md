@@ -9,9 +9,13 @@ bronnen:
     url: "https://ovam.vlaanderen.be/asbestdaken-en-gevels"
   - titel: "OVAM — Wie mag wat verwijderen"
     url: "https://ovam.vlaanderen.be/wie-mag-wat-verwijderen"
+  - titel: "FOD Werkgelegenheid — Ondernemingen voor eenvoudige handelingen"
+    url: "https://werk.belgie.be/nl/erkenningen/melding-lijst-van-ondernemingen-die-sloop-verwijderingswerkzaamheden-mogen-uitvoeren-0"
+  - titel: "FOD Werkgelegenheid — Erkende asbestverwijderaars"
+    url: "https://werk.belgie.be/nl/erkenningen/erkenning-asbest-bedrijven-erkend-voor-afbraak-verwijderingswerken"
 ---
 
-**Kort antwoord:** een dak of gevel in asbestcement mag je niet ontmossen, afschuren of coaten, en je mag er geen zonnepanelen of overzetdak op plaatsen. Vervangen is de enige oplossing. OVAM raadt aan dat na ongeveer dertig jaar te doen. Je mag het als particulier zelf doen, of je laat het doen door een aannemer die op de OVAM-lijst "eenvoudige handelingen" staat.
+**Kort antwoord:** een dak of gevel in asbestcement mag je niet ontmossen, afschuren of coaten, en je mag er geen zonnepanelen of overzetdak op plaatsen. Vervangen is de enige oplossing. OVAM raadt aan dat na ongeveer dertig jaar te doen. Als particulier mag je asbestcement alleen onder [de voorwaarden van OVAM](https://ovam.vlaanderen.be/wie-mag-wat-verwijderen) zelf verwijderen. Laat je het doen? Afhankelijk van het materiaal en de staat ervan heb je een onderneming voor eenvoudige handelingen of een erkende asbestverwijderaar nodig. Controleer de lijsten van de FOD Werkgelegenheid onderaan.
 
 ## Hoe herken je een asbestdak?
 
@@ -44,9 +48,9 @@ De Vlaamse Regering wil met het Actieplan Asbestafbouw dat alle asbestcementen d
 
 ## Wie mag het verwijderen?
 
-- **Jezelf.** Als particulier mag je een dak of gevel in asbestcement zelf vervangen. Buiten een gebouw mag je hechtgebonden asbest weghalen, ook als het beschadigd is, maar dan alleen als er niemand anders in de buurt is en het materiaal bij het verwijderen niet verder breekt of vergruist. Neem altijd de voorzorgsmaatregelen van OVAM.
-- **Een aannemer "eenvoudige handelingen".** Laat je het doen, kies dan een onderneming op de lijst van OVAM. Hun werknemers volgen jaarlijks een opleiding en hebben een opleidingsattest "eenvoudige handelingen". Vóór de werken moet de aannemer een asbestinventaris van de werkzone opmaken en de verwijdering melden aan de FOD Werkgelegenheid.
-- **Een erkende asbestverwijderaar.** Die is verplicht voor risicovolle toepassingen, zoals asbesthoudend pleisterwerk, spuitasbest, leidingisolatie of een asbesthoudende lijmlaag op een chape.
+- **Als particulier.** Zelf asbestcement verwijderen mag alleen onder voorwaarden. Buiten een gebouw mag je hechtgebonden asbest weghalen, ook als het beschadigd is, maar dan alleen als er niemand anders in de buurt is en het materiaal bij het verwijderen niet verder breekt of vergruist. Neem altijd de voorzorgsmaatregelen van OVAM.
+- **Een aannemer "eenvoudige handelingen".** Controleer de toegelaten toepassingen op de [lijst van de FOD Werkgelegenheid](https://werk.belgie.be/nl/erkenningen/melding-lijst-van-ondernemingen-die-sloop-verwijderingswerkzaamheden-mogen-uitvoeren-0). De betrokken werknemers volgen jaarlijks een opleiding en hebben een opleidingsattest "eenvoudige handelingen". Vóór de werken moet de aannemer een asbestinventaris van de werkzone opmaken en de verwijdering melden aan de FOD Werkgelegenheid.
+- **Een [erkende asbestverwijderaar](https://werk.belgie.be/nl/erkenningen/erkenning-asbest-bedrijven-erkend-voor-afbraak-verwijderingswerken).** Die is verplicht voor risicovolle toepassingen, zoals asbesthoudend pleisterwerk, spuitasbest, leidingisolatie of een asbesthoudende lijmlaag op een chape.
 
 Daarnaast bestaat er een Asbestcharter voor dakaannemers, van OVAM, Bouwunie en de Vlaamse Confederatie Bouw. Wie het ondertekent, engageert zich om te werken volgens de Code van Goede Praktijk.
 
@@ -56,4 +60,4 @@ Ligt het asbestdak op een appartementsgebouw, dan hoort het bij de gemene delen.
 
 ## Een nieuw dak
 
-Bilto plaatst nieuwe dakbedekking en dakisolatie. [Vraag een gratis offerte](/#contact) en stuur er gerust een foto van je huidige dak bij.
+Bilto plaatst nieuwe dakbedekking en dakisolatie. [Vraag een offerte voor je nieuwe dak](/dakwerken#offerte). Beschrijf kort je plannen. We bespreken telefonisch welke foto’s of documenten nodig zijn.

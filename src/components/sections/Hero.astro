@@ -48,27 +48,20 @@ import { values } from '../../data/company';
        anders komt "LOKEREN · OOST-VLAANDEREN" er te dicht onder te staan. */
   }
   <Container class="relative flex min-h-[min(88vh,820px)] flex-col justify-end pb-0 pt-[160px]">
-    {
-      /* data-reveal hier is hetzelfde scroll-reveal-systeem als de rest van
-         de pagina (zie animations.ts/global.css) — maar omdat de hero al
-         vanaf scrollY 0 in beeld is, vuurt de IntersectionObserver meteen
-         bij het laden. Geeft zo een gestaggerde intro zonder extra JS. */
-    }
-    <div class="flex max-w-[840px] flex-col gap-7 pb-16" data-reveal-group>
-      <p class="font-heading text-[13px] font-semibold uppercase tracking-[0.14em] text-gold" data-reveal>
+    <div class="flex max-w-[840px] flex-col gap-7 pb-16">
+      <p class="font-heading text-[13px] font-semibold uppercase tracking-[0.14em] text-gold">
         {hero.eyebrow}
       </p>
       <h1
         class="text-[36px] font-extrabold leading-[1.08] tracking-[-0.03em] text-white lg:text-[64px]"
-        data-reveal
       >
         {hero.headingLine1}<br />
         <span class="text-gold">{hero.headingLine2}</span>
       </h1>
-      <p class="max-w-[640px] text-[20px] leading-relaxed text-[#E4E1DA]" data-reveal>
+      <p class="max-w-[640px] text-[20px] leading-relaxed text-[#E4E1DA]">
         {hero.subhead}
       </p>
-      <div class="flex flex-wrap gap-4" data-reveal>
+      <div class="flex flex-wrap gap-4">
         <a
           href={hero.primaryCta.href}
           class="whitespace-nowrap rounded-card bg-gold px-[30px] py-[20px] text-[16px] font-bold text-ink shadow-[0_12px_30px_var(--color-gold-glow)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-gold-hover hover:shadow-[0_18px_38px_var(--color-gold-glow)] active:translate-y-0"
@@ -88,18 +81,14 @@ import { values } from '../../data/company';
            tweede kolom door de wisselende tekstbreedte per rij nooit mooi
            uitgelijnd. Vanaf nav: is de 840px-kolom breed genoeg voor alle
            items op één rij, dus daar wél een gewone rij.
-           data-reveal-group/-reveal hier is genest in de hero's eigen groep
-           hierboven — elk vinkje krijgt zo zijn eigen gestaggerde intro
-           (nth-child uit dezelfde CSS-regel als de rest van de site) i.p.v.
-           als één blok mee te faden met de rest van de hero. */
+           */
       }
       <div
         class="mt-1 flex flex-col gap-y-3 border-t border-white/15 pt-6 nav:flex-row nav:flex-wrap nav:items-center nav:gap-x-7"
-        data-reveal-group
       >
         {
           values.map((value) => (
-            <div class="group flex w-fit items-center gap-2.5 transition-transform duration-200 hover:-translate-y-0.5" data-reveal>
+            <div class="group flex w-fit items-center gap-2.5 transition-transform duration-200 hover:-translate-y-0.5">
               <Icon
                 name="check"
                 class="h-4 w-4 shrink-0 text-gold transition-transform duration-200 group-hover:scale-125"

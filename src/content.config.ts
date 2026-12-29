@@ -12,6 +12,7 @@ const services = defineCollection({
     // (zoekterm), zonder de kaart, het menu of de h1 te wijzigen.
     seoTitle: z.string().optional(),
     shortDescription: z.string(),
+    informatief: z.boolean().default(false),
     icon: z.enum([
       'cable',
       'building',

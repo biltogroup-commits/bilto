@@ -12,9 +12,10 @@ import { getServices } from '../../lib/content';
 
 interface Props {
   transparent?: boolean;
+  offerteHref: string;
 }
 
-const { transparent = false } = Astro.props;
+const { transparent = false, offerteHref } = Astro.props;
 
 const services = await getServices();
 ---
@@ -84,32 +85,33 @@ const services = await getServices();
         {company.phone}
       </a>
       <a
-        href="/#contact"
+        href={offerteHref}
         class="rounded-card bg-gold px-[22px] py-[15px] text-[15px] font-bold text-ink shadow-[0_10px_26px_var(--color-gold-glow)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-gold-hover hover:shadow-[0_14px_32px_var(--color-gold-glow)] active:translate-y-0"
       >
         Gratis offerte
       </a>
     </div>
 
-    <input type="checkbox" id="mobile-nav-toggle" class="peer sr-only nav:hidden" />
-    <label
-      for="mobile-nav-toggle"
+    <a
+      id="mobile-nav-toggle"
+      href="#mobile-menu-panel"
+      aria-controls="mobile-menu-panel"
       class="flex h-11 w-11 items-center justify-center rounded-card bg-gold text-ink nav:hidden"
     >
       <span class="sr-only">Open menu</span>
       <Icon name="menu" class="h-6 w-6" />
-    </label>
+    </a>
 
     <div
       id="mobile-menu-panel"
-      class="invisible fixed inset-0 z-50 flex flex-col overflow-y-auto bg-white px-6 py-7 text-ink opacity-0 transition-[opacity,visibility] duration-200 peer-checked:visible peer-checked:opacity-100 nav:hidden"
+      class="invisible fixed inset-0 z-50 flex flex-col overflow-y-auto bg-white px-6 py-7 text-ink opacity-0 transition-[opacity,visibility] duration-200 nav:hidden"
     >
       <div class="mb-6 flex items-center justify-between">
         <span class="font-heading text-[18px] font-extrabold tracking-[0.16em] text-heading">BILTO</span>
-        <label for="mobile-nav-toggle" class="flex h-9 w-9 items-center justify-center rounded-full bg-neutral-100">
+        <a href="#mobile-nav-toggle" class="flex h-9 w-9 items-center justify-center rounded-full bg-neutral-100">
           <span class="sr-only">Sluit menu</span>
           <Icon name="x" class="h-5 w-5" />
-        </label>
+        </a>
       </div>
       <nav class="flex flex-1 flex-col gap-1" aria-label="Mobiele navigatie">
         {
@@ -133,7 +135,7 @@ const services = await getServices();
           {company.email}
         </a>
         <a
-          href="/#contact"
+          href={offerteHref}
           class="mt-2 rounded-card bg-gold px-[22px] py-[15px] text-center text-[15px] font-bold text-ink transition-all duration-200 hover:-translate-y-0.5 hover:bg-gold-hover hover:shadow-[0_10px_24px_var(--color-gold-glow)] active:translate-y-0"
         >
           Gratis offerte
@@ -144,16 +146,47 @@ const services = await getServices();
 </header>
 
 <script>
-  // Volledig-scherm menu sluit zichzelf niet bij het volgen van een
-  // ankerlink (de checkbox-toggle blijft "checked" bij same-page scroll,
-  // er is geen paginaherlaad om hem te resetten) — zonder dit blijft het
-  // witte paneel na een tik op bv. "Diensten" over de hele pagina hangen.
+  // Zonder JS werken de gewone ankerlinks via :target. Met JS openen en
+  // sluiten we het paneel zonder de scrollpositie of geschiedenis te wijzigen.
   const toggle = document.getElementById('mobile-nav-toggle');
-  if (toggle instanceof HTMLInputElement) {
-    document.querySelectorAll('#mobile-menu-panel a').forEach((link) => {
-      link.addEventListener('click', () => {
-        toggle.checked = false;
+  const panel = document.getElementById('mobile-menu-panel');
+  const close = panel?.querySelector<HTMLAnchorElement>('a[href="#mobile-nav-toggle"]');
+  if (toggle && panel && close) {
+    function setOpen(open: boolean) {
+      panel?.toggleAttribute('data-open', open);
+      toggle?.setAttribute('aria-expanded', String(open || panel?.matches(':target')));
+    }
+    toggle.addEventListener('click', (event) => {
+      event.preventDefault();
+      setOpen(true);
+      close.focus({ preventScroll: true });
+    });
+    panel.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', (event) => {
+        if (link === close && !panel.matches(':target')) {
+          event.preventDefault();
+          toggle.focus({ preventScroll: true });
+        }
+        setOpen(false);
       });
     });
+    const lastLink = panel.querySelector<HTMLAnchorElement>('a[href$="#offerte"]');
+    document.addEventListener('keydown', (event) => {
+      if (!panel.matches('[data-open], :target') || !panel.getClientRects().length) return;
+      if (event.key === 'Escape') close.click();
+      if (event.key !== 'Tab' || !lastLink) return;
+      // Houd de toetsenbordfocus binnen het schermvullende menu.
+      if (event.shiftKey && document.activeElement === close) {
+        event.preventDefault();
+        lastLink.focus();
+      } else if (!event.shiftKey && document.activeElement === lastLink) {
+        event.preventDefault();
+        close.focus();
+      }
+    });
+    window.matchMedia('(min-width: 900px)').addEventListener('change', () => setOpen(false));
+    const syncHash = () => toggle.setAttribute('aria-expanded', String(panel.matches(':target, [data-open]')));
+    window.addEventListener('hashchange', syncHash);
+    syncHash();
   }
 </script>

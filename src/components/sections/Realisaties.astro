@@ -25,12 +25,12 @@ function categoryLabel(value: string) {
           Werk uit de regio
         </SectionHeading>
       </div>
-      <p class="text-[15px] font-medium text-neutral-500" data-gallery-count>
-        {galleryItems.length} van {galleryItems.length} projecten
+      <p class="text-[15px] font-medium text-neutral-500" data-gallery-count aria-live="polite">
+        {galleryItems.length} van {galleryItems.length} beelden
       </p>
     </div>
 
-    <div class="mb-8 flex flex-wrap gap-2.5" role="group" aria-label="Filter realisaties op categorie">
+    <div hidden data-filters class="mb-8 flex flex-wrap gap-2.5" role="group" aria-label="Filter realisaties op categorie">
       {
         galleryFilters.map((filter, index) => (
           <button
@@ -47,47 +47,49 @@ function categoryLabel(value: string) {
 
     <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3" data-gallery-grid data-reveal-group>
       {
-        galleryItems.map((item) => (
-          <a
-            href={item.href ?? '#realisaties'}
-            data-category={item.category}
-            data-reveal
-            class:list={[
-              'group overflow-hidden rounded-card border border-neutral-100 bg-white transition-all duration-200 hover:-translate-y-1.5 hover:border-gold hover:shadow-[0_16px_32px_rgba(30,30,30,0.10)]',
-              item.tekst && 'lg:col-span-2 lg:grid lg:grid-cols-2',
-            ]}
-          >
-            <div class="relative overflow-hidden">
-              <ImagePlaceholder
-                label={item.image.label}
-                ratio={item.image.ratio}
-                src={item.image.src}
-                class={`rounded-none transition-transform duration-500 ease-out group-hover:scale-[1.06]${item.tekst ? ' w-full lg:absolute lg:inset-0 lg:h-full' : ''}`}
-              />
-              <ShineSweep />
-            </div>
-            <div class:list={['p-4', item.tekst && 'lg:flex lg:flex-col lg:items-start lg:justify-center lg:p-8']}>
-              <p class:list={['text-[16px] font-semibold text-heading', item.tekst && 'lg:text-[24px] lg:font-extrabold lg:leading-tight lg:tracking-[-0.02em]']}>
-                {item.title}
-              </p>
-              <span class:list={['mt-1.5 inline-block rounded-full bg-neutral-100 px-2.5 py-1 text-[12px] font-medium text-neutral-700 transition-colors group-hover:bg-gold/15', item.tekst && 'lg:order-first lg:mb-4 lg:mt-0']}>
-                {categoryLabel(item.category)}
-              </span>
-              {
-                item.tekst && (
-                  <>
-                    <p class="mt-3 text-[15px] leading-relaxed text-neutral-700 sm:max-lg:hidden">{item.tekst}</p>
-                    <span class="mt-4 inline-flex items-center gap-2 text-[15px] font-semibold text-heading underline decoration-gold underline-offset-4 sm:max-lg:hidden">
-                      Bekijk het project
-                      <Icon name="arrow-right" class="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
-                    </span>
-                  </>
-                )
-              }
-            </div>
-          </a>
-        ))
-      }
+        galleryItems.map((item) => {
+          const Card = item.href ? 'a' : 'div';
+          return (
+            <Card
+              href={item.href}
+              data-category={item.category}
+              class:list={[
+                'overflow-hidden rounded-card border border-neutral-100 bg-white',
+                item.href && 'group transition-all duration-200 hover:-translate-y-1.5 hover:border-gold hover:shadow-[0_16px_32px_rgba(30,30,30,0.10)]',
+                item.tekst && 'lg:col-span-2 lg:grid lg:grid-cols-2',
+              ]}
+            >
+              <div class="relative overflow-hidden">
+                <ImagePlaceholder
+                  label={item.image.label}
+                  ratio={item.image.ratio}
+                  src={item.image.src}
+                  class={`rounded-none transition-transform duration-500 ease-out group-hover:scale-[1.06]${item.tekst ? ' w-full lg:absolute lg:inset-0 lg:h-full' : ''}`}
+                />
+                {item.href && <ShineSweep />}
+              </div>
+              <div class:list={['p-4', item.tekst && 'lg:flex lg:flex-col lg:items-start lg:justify-center lg:p-8']}>
+                <p class:list={['text-[16px] font-semibold text-heading', item.tekst && 'lg:text-[24px] lg:font-extrabold lg:leading-tight lg:tracking-[-0.02em]']}>
+                  {item.title}{item.illustratie && <span class="ml-2 text-[13px] font-medium text-neutral-500">(illustratie)</span>}
+                </p>
+                <span class:list={['mt-1.5 inline-block rounded-full bg-neutral-100 px-2.5 py-1 text-[12px] font-medium text-neutral-700 transition-colors group-hover:bg-gold/15', item.tekst && 'lg:order-first lg:mb-4 lg:mt-0']}>
+                  {categoryLabel(item.category)}
+                </span>
+                {
+                  item.href && item.tekst && (
+                    <>
+                      <p class="mt-3 text-[15px] leading-relaxed text-neutral-700 sm:max-lg:hidden">{item.tekst}</p>
+                      <span class="mt-4 inline-flex items-center gap-2 text-[15px] font-semibold text-heading underline decoration-gold underline-offset-4 sm:max-lg:hidden">
+                        Bekijk het project
+                        <Icon name="arrow-right" class="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
+                      </span>
+                    </>
+                  )
+                }
+              </div>
+            </Card>
+          );
+        })}
     </div>
 
     <p class="hidden py-16 text-center text-[16px] text-neutral-500" data-gallery-empty>
