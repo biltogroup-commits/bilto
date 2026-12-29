@@ -64,7 +64,10 @@ function categoryLabel(value: string) {
                   label={item.image.label}
                   ratio={item.image.ratio}
                   src={item.image.src}
-                  class={`rounded-none transition-transform duration-500 ease-out group-hover:scale-[1.06]${item.tekst ? ' w-full lg:absolute lg:inset-0 lg:h-full' : ''}`}
+                  class:list={[
+                    'rounded-none transition-transform duration-500 ease-out group-hover:scale-[1.06]',
+                    item.tekst && 'w-full lg:absolute lg:inset-0 lg:h-full',
+                  ]}
                 />
                 {item.href && <ShineSweep />}
               </div>
@@ -107,10 +110,10 @@ function categoryLabel(value: string) {
           src={beforeAfter.after.src}
           alt="Na — nieuwe dakbedekking"
           sizes="(min-width: 1180px) 1100px, 100vw"
-          class="absolute inset-0 h-full w-full object-cover"
+          class="pointer-events-none absolute inset-0 h-full w-full object-cover"
         />
         <div data-ba-before style="clip-path: inset(0 50% 0 0)" class="absolute inset-0">
-          <ResponsiveImg src={beforeAfter.before.src} alt="Voor — oude dakbedekking" sizes="(min-width: 1180px) 1100px, 100vw" class="h-full w-full object-cover" />
+          <ResponsiveImg src={beforeAfter.before.src} alt="Voor — oude dakbedekking" sizes="(min-width: 1180px) 1100px, 100vw" class="pointer-events-none h-full w-full object-cover" />
         </div>
         <div
           data-ba-divider
