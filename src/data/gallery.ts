@@ -27,7 +27,7 @@ export const galleryItems: GalleryItem[] = [
   {
     title: 'Gevelisolatie met crepi in Zwijnaarde',
     category: 'gevelwerken',
-    image: { label: 'Woning in Zwijnaarde met nieuwe lichte crepi en donkere plint', ratio: '4:3' as const, src: '/images/realisaties/zwijnaarde-crepi-afgewerkt.jpg' },
+    image: { label: 'Woning in Zwijnaarde met nieuwe lichte crepi en donkere plint', ratio: '4:3' as const, src: '/images/realisaties/zwijnaarde-crepi-resultaat.jpg' },
     href: '/realisaties/gevelisolatie-crepi-zwijnaarde',
     tekst: 'Van rode baksteen naar buitenisolatie met een lichte crepi. Bekijk elke stap in foto\'s.',
   },

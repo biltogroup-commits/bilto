@@ -4,8 +4,8 @@ description: "Een halfopen woning met bakstenen gevel kreeg in Zwijnaarde (Gent)
 gemeente: Zwijnaarde
 diensten: [gevelwerken]
 foto:
-  src: /images/realisaties/zwijnaarde-crepi-afgewerkt.jpg
-  alt: Woning in Zwijnaarde met nieuwe lichte crepi en donkere plint, stelling nog rond de gevel
+  src: /images/realisaties/zwijnaarde-crepi-resultaat.jpg
+  alt: Afgewerkte woning in Zwijnaarde met lichte crepi, donkere plint en zwarte vensterbanken
 stappen:
   - titel: "Vooraf: bakstenen gevel"
     tekst: De woning had een gevel in rode baksteen. De stelling staat klaar en de grond voor de gevel is afgedekt.
@@ -20,11 +20,11 @@ stappen:
     src: /images/realisaties/zwijnaarde-basislaag.jpg
     alt: Gevel met grijze basislaag over de isolatie, klaar voor de crepi
   - titel: Crepi als afwerking
-    tekst: De afwerklaag is een lichte crepi, met een donkere plint en een nieuwe zwarte vensterbank. Op de foto staat de stelling er nog.
-    src: /images/realisaties/zwijnaarde-crepi-afgewerkt.jpg
-    alt: Afgewerkte gevel in lichte crepi met donkere plint en zwarte vensterbank
+    tekst: De stelling is weg. Zijgevel en aanbouw hebben dezelfde lichte crepi, met een donkere plint en zwarte vensterbanken.
+    src: /images/realisaties/zwijnaarde-crepi-zijgevel.jpg
+    alt: Zijgevel en aanbouw in lichte crepi met donkere plint en zwarte vensterbanken
 ---
 
 Deze halfopen woning in Zwijnaarde, een deelgemeente van Gent, had een gevel
 in rode baksteen. Bilto isoleerde de gevel aan de buitenkant en werkte hem af
-met een lichte crepi. De voorgevel en de zijgevel vormen nu één geheel.
+met een lichte crepi. Voorgevel, zijgevel en aanbouw vormen nu één geheel.

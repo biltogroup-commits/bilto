@@ -26,12 +26,21 @@ const artikels = (await getArtikels()).filter((artikel) => artikel.data.diensten
 <BaseLayout title={`${title} — Bilto`} {description} image={foto.src}>
   <article class="bg-white py-section lg:py-section-lg">
     <Container>
-      <div class="max-w-2xl">
-        <Breadcrumbs items={[{ label: 'Realisaties', href: '/#realisaties' }, { label: title }]} class="mb-6" />
-        <PageTitle>{title}</PageTitle>
-        <div class="prose-bilto mt-6 text-[18px] leading-relaxed text-neutral-700">
-          <Content />
+      <div class="grid grid-cols-1 gap-8 nav:grid-cols-2 nav:items-center lg:gap-16">
+        <div>
+          <Breadcrumbs items={[{ label: 'Realisaties', href: '/#realisaties' }, { label: title }]} class="mb-6" />
+          <PageTitle>{title}</PageTitle>
+          <div class="prose-bilto mt-6 text-[18px] leading-relaxed text-neutral-700">
+            <Content />
+          </div>
         </div>
+        <ResponsiveImg
+          src={foto.src}
+          alt={foto.alt}
+          loading="eager"
+          sizes="(min-width: 1180px) 560px, (min-width: 900px) 50vw, calc(100vw - 40px)"
+          class="aspect-[4/3] w-full rounded-card object-cover"
+        />
       </div>
 
       <h2 class="mt-12 text-[26px] font-extrabold tracking-[-0.02em] text-heading">Het project in {stappen.length} stappen</h2>
@@ -42,7 +51,6 @@ const artikels = (await getArtikels()).filter((artikel) => artikel.data.diensten
               <ResponsiveImg
                 src={stap.src}
                 alt={stap.alt}
-                loading={index === 0 ? 'eager' : 'lazy'}
                 sizes="(min-width: 1180px) 560px, (min-width: 900px) 50vw, calc(100vw - 40px)"
                 class="aspect-[4/3] w-full rounded-card object-cover"
               />
