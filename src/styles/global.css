@@ -229,6 +229,12 @@
 [data-reveal-group] > .reveal-pending:nth-child(8) { transition-delay: 560ms; }
 [data-reveal-group] > .reveal-pending:nth-child(9) { transition-delay: 640ms; }
 
+/* Verberg secties buiten beeld meteen bij de start.
+   Animeer ze pas wanneer ze in beeld komen. */
+.reveal-pending:not(.is-revealed) {
+  transition-property: none;
+}
+
 .reveal-pending.is-revealed {
   opacity: 1;
   transform: none;
