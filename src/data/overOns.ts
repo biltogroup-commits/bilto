@@ -3,7 +3,7 @@ export const overOns = {
   eyebrow: 'Over ons',
   heading: 'Van plaatsbezoek tot oplevering',
   paragraphs: [
-    'Bilto is een bouwbedrijf uit Lokeren, actief in Oost- en West-Vlaanderen. We doen renovaties, dak- en gevelwerken, pleisterwerk en kabelwerken.',
+    'Bilto is een bouwbedrijf uit Lokeren, actief in Oost- en West-Vlaanderen. We doen renovaties, dak- en gevelwerken, pleisterwerk, kabelwerken en asbestverwijdering.',
     'We komen eerst kijken en maken dan een gratis offerte. Tijdens de werken weet je wat er gebeurt en wanneer, en na afloop overlopen we het resultaat samen met jou.',
   ],
   // Cijfers van de klant (2026-11-14).

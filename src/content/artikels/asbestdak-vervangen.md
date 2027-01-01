@@ -60,4 +60,4 @@ Ligt het asbestdak op een appartementsgebouw, dan hoort het bij de gemene delen.
 
 ## Een nieuw dak
 
-Bilto plaatst nieuwe dakbedekking en dakisolatie. [Vraag een offerte voor je nieuwe dak](/dakwerken#offerte). Beschrijf kort je plannen. We bespreken telefonisch welke foto’s of documenten nodig zijn.
+Bilto verwijdert asbest en plaatst daarna nieuwe dakbedekking en dakisolatie. [Vraag een gratis offerte](/asbestverwijdering#offerte) en beschrijf kort je plannen. We bespreken telefonisch welke foto’s of documenten nodig zijn.

@@ -1,8 +1,8 @@
 ---
-title: "Premie dak- en gevelisolatie 2026–2027: voor wie?"
-description: "Wie krijgt nog Mijn VerbouwPremie voor dak- en gevelisolatie? Bedragen en inkomensgrenzen voor 2026 en 2027, en de nieuwe regels voor verhuurders."
+title: "Premie dak- en gevelisolatie 2027: voor wie?"
+description: "Wie krijgt nog Mijn VerbouwPremie voor dak- en gevelisolatie? Bedragen en inkomensgrenzen voor 2027, en de nieuwe regels voor verhuurders."
 gepubliceerd: 2026-11-10
-gecontroleerd: 2026-12-29
+gecontroleerd: 2027-01-01
 diensten: [dakwerken, gevelwerken, asbestverwijdering]
 bronnen:
   - titel: "Vlaanderen.be — Wijzigingen Mijn VerbouwPremie vanaf 2026"
@@ -39,9 +39,7 @@ Wat telt, is de **datum van je premieaanvraag**, niet de datum van de werken.
 
 ## In welke inkomenscategorie zit je?
 
-Dat hangt af van je belastbaar inkomen op het laatst beschikbare aanslagbiljet. Het inkomen van alle eigenaars die in de woning wonen en van hun wettelijke partner telt mee. In 2027 liggen de grenzen hoger dan in 2026. De datum van je aanvraag bepaalt welke voor jou gelden.
-
-**Aanvraag in 2027** (1 januari tot en met 31 december):
+Dat hangt af van je belastbaar inkomen op het laatst beschikbare aanslagbiljet. Het inkomen van alle eigenaars die in de woning wonen en van hun wettelijke partner telt mee. Deze grenzen gelden voor elke aanvraag van 1 januari tot en met 31 december 2027, ook als de werken al in 2026 klaar waren:
 
 | | Categorie 4 | Categorie 3 |
 |---|---|---|
@@ -49,15 +47,7 @@ Dat hangt af van je belastbaar inkomen op het laatst beschikbare aanslagbiljet. 
 | Alleenstaande met 1 persoon ten laste, of koppel | tot 38.790 euro | tot 63.260 euro |
 | Per (bijkomende) persoon ten laste | + 4.620 euro | + 4.620 euro |
 
-**Aanvraag in 2026** (tot en met 31 december):
-
-| | Categorie 4 | Categorie 3 |
-|---|---|---|
-| Alleenstaande | tot 24.750 euro | tot 43.240 euro |
-| Alleenstaande met 1 persoon ten laste, of koppel | tot 37.110 euro | tot 60.520 euro |
-| Per (bijkomende) persoon ten laste | + 4.420 euro | + 4.420 euro |
-
-Zit je net boven een grens van 2026, dan kan je in 2027 met hetzelfde inkomen wel een premie krijgen, of een hogere.
+De grenzen liggen hoger dan in 2026: een alleenstaande zat vorig jaar tot 43.240 euro in categorie 3, een koppel tot 60.520 euro. Viel je toen net uit de boot, dan kan je in 2027 met hetzelfde inkomen wel een premie krijgen.
 
 Heb je een tweede woning of bouwgrond volledig in volle eigendom, dan kom je automatisch in categorie 1 terecht.
 
@@ -102,7 +92,7 @@ De Vlaamse Regering keurde op 18 december 2026 nieuwe regels voor verhuurders go
 
 - Je verhuurt de woning minstens 3 jaar aan iemand die er zijn hoofdverblijfplaats heeft. Dat mag geen familielid tot en met de tweede graad zijn.
 - Je hebt bij de aanvraag een geldig **conformiteitsattest** van de gemeente.
-- De huurprijs ligt niet hoger dan het gemiddelde dat de Huurschatter van de Vlaamse overheid geeft. In 2026 is de bovengrens 1.016,53 euro per maand, en 1.129,48 euro in bepaalde gemeenten.
+- De huurprijs ligt niet hoger dan het gemiddelde dat de Huurschatter van de Vlaamse overheid geeft. Daarnaast geldt een bovengrens. In 2026 was dat 1.016,53 euro per maand, en 1.129,48 euro in bepaalde gemeenten. Het bedrag voor 2027 stond op 1 januari nog niet op vlaanderen.be.
 
 Facturen vanaf 1 februari 2025 worden aanvaard. Laat je nu het dak of de gevel van een huurwoning isoleren, bewaar dan je facturen en betalingsbewijzen. Voldoe je binnen 3 jaar na de aanvraag niet meer aan de verhuurvoorwaarden, dan kan je de premie moeten terugbetalen.
 
@@ -113,8 +103,8 @@ Facturen vanaf 1 februari 2025 worden aanvaard. Laat je nu het dak of de gevel v
 - Je vraagt de premie aan **nadat de werken klaar zijn**, met de eindfactuur. Die factuur mag bij de aanvraag niet ouder zijn dan 2 jaar.
 - Bewaar alle documenten, betalingsbewijzen en foto's van voor en na de werken tot 2 jaar na de uitbetaling.
 
-Je vraagt de premie aan via Mijn VerbouwLoket. Op vlaanderen.be staat voor 2026 en voor 2027 een simulator waarmee je vooraf je bedrag berekent.
+Je vraagt de premie aan via Mijn VerbouwLoket. Op vlaanderen.be staat een simulator voor 2027 waarmee je vooraf je bedrag berekent.
 
 ## Dak of gevel laten isoleren
 
-Vraag een offerte voor [je dak](/dakwerken#offerte) of [je gevel](/gevelwerken#offerte). Vermeld er gerust bij of je een premie wil aanvragen.
+Bilto plaatst dakisolatie, nieuwe dakbedekking en gevelisolatie met crepi-afwerking, en verwijdert asbest. Vraag een gratis offerte voor [je dak](/dakwerken#offerte) of [je gevel](/gevelwerken#offerte). Vermeld er gerust bij of je een premie wil aanvragen.

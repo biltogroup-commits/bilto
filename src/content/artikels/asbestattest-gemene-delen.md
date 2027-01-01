@@ -1,8 +1,8 @@
 ---
 title: "Asbestattest gemene delen: verplicht vanaf 2027"
-description: "Elke VME van een gebouw van vóór 2001 heeft een asbestattest voor de gemene delen nodig. Zonder attest kan je vanaf 2027 geen appartement verkopen."
+description: "Elke VME van een gebouw van vóór 2001 heeft een asbestattest voor de gemene delen nodig. Zonder attest kan je sinds 1 januari 2027 geen appartement verkopen."
 gepubliceerd: 2026-12-06
-gecontroleerd: 2026-12-24
+gecontroleerd: 2027-01-01
 diensten: [asbestverwijdering, dakwerken, renovatie]
 bronnen:
   - titel: "OVAM — Het asbestattest voor de gemene delen"
@@ -13,15 +13,15 @@ bronnen:
     url: "https://ovam.vlaanderen.be/veelgestelde-vragen-over-het-asbestattest"
 ---
 
-**Kort antwoord:** staat je appartementsgebouw er al van vóór 2001, dan heeft de vereniging van mede-eigenaars (VME) een apart asbestattest nodig voor de gemene delen, ook gemeenschappelijke delen genoemd. De deadline is **31 december 2026**. Vanaf 1 januari 2027 geeft de verkoper van een appartement twee attesten aan de koper: dat van het appartement zelf en dat van de gemene delen. Ontbreekt het tweede, dan wordt de verkoop geblokkeerd.
+**Kort antwoord:** staat je appartementsgebouw er al van vóór 2001, dan heeft de vereniging van mede-eigenaars (VME) een apart asbestattest nodig voor de gemene delen, ook gemeenschappelijke delen genoemd. Dat attest moest er uiterlijk op **31 december 2026** zijn. Sinds 1 januari 2027 geeft de verkoper van een appartement twee attesten aan de koper: dat van het appartement zelf en dat van de gemene delen. Ontbreekt het tweede, dan wordt de verkoop geblokkeerd.
 
-Midden november 2026 had volgens OVAM nog maar 43% van de Vlaamse VME's het attest.
+Veel gebouwen zijn nog niet in orde: midden november 2026 had volgens OVAM maar 43% van de Vlaamse VME's het attest.
 
-## Nog geen attest na de deadline?
+## Nog geen attest? Dit doe je nu
 
-De verplichting blijft gelden. Vanaf 1 januari 2027 raakt elke verkoop in het gebouw geblokkeerd zolang het attest er niet is, dus ook die van een buur. Stel daarom zo snel mogelijk een gecertificeerde asbestdeskundige aan. OVAM waarschuwt dat de wachttijden rond de deadline oplopen en dat de tarieven dan hoger kunnen liggen.
+De verplichting blijft gelden, ook nu de einddatum voorbij is. Elke verkoop in het gebouw is geblokkeerd zolang het attest er niet is, dus ook die van een buur. Stel daarom zo snel mogelijk een gecertificeerde asbestdeskundige aan. OVAM waarschuwde dat de wachttijden rond de einddatum oplopen en dat de tarieven dan hoger kunnen liggen. Vraag dus bij meerdere deskundigen een prijs en een datum.
 
-Heeft de VME het attest al? Dan krijgt elke kandidaat-koper het te zien, ook bij een verkoop vóór 2027.
+Heeft de VME het attest al? Dan krijgt elke kandidaat-koper het te zien.
 
 ## Wat zijn de gemene delen?
 
@@ -64,6 +64,6 @@ Niet alle asbest moet weg. Soms volstaat het om het veilig te beheren. Het attes
 
 Over het attest voor je eigen appartement of woning lees je meer in [Asbestattest in Vlaanderen: wanneer verplicht en wat daarna?](/advies/asbestattest).
 
-## Renoveren na de asbestverwijdering
+## Asbest laten verwijderen
 
-Plan je als vereniging van mede-eigenaars werken aan het dak of de gevel? Laat eerst een deskundige bepalen welke aanpak nodig is en wie de werken mag uitvoeren. [Bespreek de renovatie met Bilto](/renovatie#offerte). We bellen je terug en spreken af welke informatie uit het attest nodig is.
+Staat er in het attest van de gemene delen dat een asbestcementen dak of gevelbekleding weg moet? Bilto verwijdert asbest en plaatst daarna een nieuw dak of werkt de gevel af. [Vraag een gratis offerte](/asbestverwijdering#offerte) en vermeld wat er in het attest staat. We bellen je terug en spreken af welke documenten nodig zijn.

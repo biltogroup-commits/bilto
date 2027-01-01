@@ -22,9 +22,9 @@ export const faq = [
       'We werken met een duidelijke offerte per post, zodat je vooraf weet wat je betaalt. Betalingsschema en -voorwaarden worden samen met de offerte afgesproken.',
   },
   {
-    question: 'Wat als ik asbest vermoed bij mijn renovatie?',
+    question: 'Verwijderen jullie ook asbest?',
     answer:
-      'Laat eerst een deskundige nagaan welke maatregelen nodig zijn en wie de werken mag uitvoeren. Daarna bespreken we met jou de renovatie van je dak of gevel.',
+      'Ja, we verwijderen asbest en voeren het af volgens de geldende regels, als onderdeel van je renovatie- of afbraakproject.',
   },
   {
     question: 'Wat zit er in de gratis offerte?',

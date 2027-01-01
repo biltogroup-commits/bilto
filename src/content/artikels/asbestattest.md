@@ -28,7 +28,7 @@ bronnen:
 
 **Kort antwoord:** is je gebouw gebouwd vóór 2001, dan heb je een asbestattest nodig wanneer je het verkoopt of schenkt. Tegen 2032 moet elke eigenaar van zo'n gebouw er een hebben. Het asbest weghalen is voor een woning niet verplicht, maar het attest vertelt je wel wat er moet gebeuren om je woning asbestveilig te maken.
 
-Woon je in een appartementsgebouw van vóór 2001? Dan heeft de vereniging van mede-eigenaars een apart attest nodig voor de gemene delen, met als deadline **31 december 2026**. Lees [Asbestattest gemene delen: verplicht vanaf 2027](/advies/asbestattest-gemene-delen).
+Woon je in een appartementsgebouw van vóór 2001? Dan heeft de vereniging van mede-eigenaars een apart attest nodig voor de gemene delen, en dat moest er uiterlijk op **31 december 2026** zijn. Lees [Asbestattest gemene delen: verplicht vanaf 2027](/advies/asbestattest-gemene-delen).
 
 ## Wanneer heb je een asbestattest nodig?
 
@@ -47,7 +47,7 @@ Het **bouwjaar uit het kadaster** telt. Ook een woning van vóór 2001 die na 20
 ## De belangrijke data
 
 - **23 november 2022:** verplicht bij verkoop en schenking.
-- **31 december 2026:** deadline voor elke vereniging van mede-eigenaars (VME) om een apart asbestattest te hebben voor de gemene delen van een appartementsgebouw. Vanaf 1 januari 2027 krijgt de koper van een appartement beide attesten. Meer in [Asbestattest voor de gemene delen](/advies/asbestattest-gemene-delen).
+- **31 december 2026:** einddatum voor elke vereniging van mede-eigenaars (VME) om een apart asbestattest te hebben voor de gemene delen van een appartementsgebouw. Sinds 1 januari 2027 krijgt de koper van een appartement beide attesten. Meer in [Asbestattest voor de gemene delen](/advies/asbestattest-gemene-delen).
 - **2030:** verplicht bij een nieuw huurcontract voor een woning. Ook gebouwen waar werknemers werken, onderwijsgebouwen en gebouwen voor jeugd en recreatie moeten dan een attest hebben. Volgens OVAM werd de deadline voor die gebouwen vervroegd van 2032 naar 2030.
 - **2032:** elke andere eigenaar van een gebouw van vóór 2001 moet een asbestattest hebben.
 - **2034:** de Vlaamse overheid wil dan het meest risicovolle asbest weg hebben, zoals asbestcementen dak- en gevelbekleding. Voor particulieren is dat een streefdoel, geen verplichting.
@@ -108,7 +108,7 @@ Ja, als je een gebouw van vóór 2001 verkoopt of schenkt. Tegen 2032 moet elke 
 
 ### Vanaf wanneer is een asbestattest verplicht?
 
-Bij verkoop en schenking sinds 23 november 2022. Voor de gemene delen van een appartementsgebouw vanaf 1 januari 2027. Bij een nieuw huurcontract voor een woning vanaf 2030. Voor elk ander gebouw van vóór 2001 tegen 2032.
+Bij verkoop en schenking sinds 23 november 2022. Voor de gemene delen van een appartementsgebouw sinds 1 januari 2027. Bij een nieuw huurcontract voor een woning vanaf 2030. Voor elk ander gebouw van vóór 2001 tegen 2032.
 
 ### Heb ik een asbestattest nodig bij verhuur?
 
@@ -124,7 +124,7 @@ Je kiest zelf een gecertificeerde asbestdeskundige uit de lijst van OVAM en vraa
 
 ### Heb ik een asbestattest nodig voor een appartement?
 
-Ja. Verkoop of schenk je een appartement in een gebouw van vóór 2001, dan heb je een attest nodig voor je eigen appartement. De vereniging van mede-eigenaars heeft daarnaast een apart attest nodig voor de gemene delen. Vanaf 1 januari 2027 geef je bij de verkoop beide attesten aan de koper. Zie [Asbestattest voor de gemene delen](/advies/asbestattest-gemene-delen).
+Ja. Verkoop of schenk je een appartement in een gebouw van vóór 2001, dan heb je een attest nodig voor je eigen appartement. De vereniging van mede-eigenaars heeft daarnaast een apart attest nodig voor de gemene delen. Sinds 1 januari 2027 geef je bij de verkoop beide attesten aan de koper. Zie [Asbestattest voor de gemene delen](/advies/asbestattest-gemene-delen).
 
 ### Heb ik een asbestattest nodig bij een schenking?
 
@@ -138,6 +138,6 @@ Het standaard attest onderzoekt alleen wat zichtbaar is. OVAM raadt daarom vóó
 
 Voor een woning is dat niet verplicht, voor publieke gebouwen wel. Het attest zegt per materiaal welke actie nodig is.
 
-## Renoveren na de asbestverwijdering
+## Asbest laten verwijderen
 
-Wil je na de asbestverwijdering je dak of gevel renoveren? Laat eerst een deskundige bepalen welke aanpak nodig is en wie de werken mag uitvoeren. [Bespreek de renovatie met Bilto](/renovatie#offerte). We bellen je terug en spreken af welke informatie uit het attest nodig is.
+Staat er in je asbestattest "verwijderen", of wil je een asbestcementen dak vervangen? Bilto verwijdert asbest en plaatst daarna een nieuw dak. [Vraag een gratis offerte](/asbestverwijdering#offerte) en vermeld wat er in je attest staat. We bellen je terug en spreken af welke documenten nodig zijn.
